@@ -35,7 +35,7 @@
         +
 08_variable_construction/outputs/price_quantity_variables.csv  
         +
-04_dli_analysis/complete_us_distances_cepii.json (地理距离数据)
+07_dli_analysis/complete_us_distances_cepii.json (地理距离数据)
                         ↓
             run_lp_irf.py (地理控制LP-IRF分析)
                         ↓

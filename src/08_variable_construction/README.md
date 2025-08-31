@@ -12,10 +12,10 @@
 
 ### 1. **Node-DLI_US** (美国锚定动态锁定指数)
 - **定义**: $NodeDLI^{US}_{i,t} = s^{imp}_{i,US,t} \cdot DLI_{US\to i,t} + (1-s^{imp}_{i,US,t}) \cdot DLI_{i\to US,t}$
-- **数据源**: 04_dli_analysis模块的边级DLI + 01模块贸易份额
+- **数据源**: 07_dli_analysis模块的边级DLI + 01模块贸易份额
 - **作用**: 量化各国与美国贸易关系的"质量"而非仅仅"数量"
 
-### 2. **Vul_US** (美国锚定脆弱性指数) 
+### 2. **[已删除错误变量]** (美国锚定脆弱性指数) 
 - **定义**: $Vul^{US}_{i,t} = s^{imp}_{i,US,t} \cdot HHI^{orig}_{i,t}$
 - **数据源**: 01模块贸易流数据
 - **作用**: 量化各国对"美国断供"风险的暴露程度
@@ -44,7 +44,6 @@
 │   ├── rawdata/              # 原始Excel文件
 │   ├── gas_ovi_clean.csv     # 清洁天然气OVI数据
 │   ├── node_dli_us_clean.csv # Node-DLI_US数据
-│   ├── vul_us_clean.csv      # Vul_US数据
 │   └── us_prod_shock_clean.csv # US冲击数据
 └── outputs/
     └── analytical_panel.csv  # 最终分析面板
@@ -78,7 +77,7 @@ python3 simple_gas_ovi_builder.py
 
 ### 核心变量覆盖率
 - **Node-DLI_US**: 58.0% (261/450)
-- **Vul_US**: 58.0% (261/450) 
+ 
 - **OVI_gas**: 50.9% (229/450)
 - **US_ProdShock**: 92.0% (414/450)
 
@@ -146,8 +145,8 @@ graph TD
 
 ### 输入依赖
 - **01_data_processing**: 贸易流数据
-- **03_metrics**: 网络中心性指标  
-- **04_dli_analysis**: DLI面板数据
+- **03_network_information**: 网络中心性指标  
+- **07_dli_analysis**: DLI面板数据
 
 ### 输出支持
 - **09_econometric_analysis**: analytical_panel.csv

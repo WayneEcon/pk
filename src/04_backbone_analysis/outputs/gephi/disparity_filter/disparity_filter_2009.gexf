@@ -1,0 +1,4522 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-08-28">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="13" title="w" type="float" />
+      <attribute id="14" title="thickness" type="double" />
+      <attribute id="15" title="r" type="double" />
+      <attribute id="16" title="g" type="double" />
+      <attribute id="17" title="b" type="double" />
+      <attribute id="18" title="alpha" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="name" type="string" />
+      <attribute id="1" title="country_name" type="string" />
+      <attribute id="2" title="region" type="string" />
+      <attribute id="3" title="total_strength" type="double" />
+      <attribute id="4" title="country_code" type="string" />
+      <attribute id="5" title="degree" type="long" />
+      <attribute id="6" title="weighted_degree" type="double" />
+      <attribute id="7" title="size" type="double" />
+      <attribute id="8" title="r" type="double" />
+      <attribute id="9" title="g" type="double" />
+      <attribute id="10" title="b" type="double" />
+      <attribute id="11" title="x" type="double" />
+      <attribute id="12" title="y" type="double" />
+    </attributes>
+    <nodes>
+      <node id="BHS" label="BHS">
+        <attvalues>
+          <attvalue for="0" value="BHS" />
+          <attvalue for="1" value="Bahamas" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2795714269.12" />
+          <attvalue for="4" value="BHS" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="46593937.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="50.70266301842216" />
+          <attvalue for="12" value="-30.09688890756172" />
+        </attvalues>
+      </node>
+      <node id="BRA" label="Brazil">
+        <attvalues>
+          <attvalue for="0" value="Brazil" />
+          <attvalue for="1" value="Brazil" />
+          <attvalue for="2" value="Latin_America" />
+          <attvalue for="3" value="34875540175.02" />
+          <attvalue for="4" value="BRA" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="4275165101.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-94.39151905748982" />
+          <attvalue for="12" value="43.72577406389132" />
+        </attvalues>
+      </node>
+      <node id="CAN" label="Canada">
+        <attvalues>
+          <attvalue for="0" value="Canada" />
+          <attvalue for="1" value="Canada" />
+          <attvalue for="2" value="North_America" />
+          <attvalue for="3" value="59349878689.54" />
+          <attvalue for="4" value="CAN" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="42775963067.55" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="63.48107740662729" />
+          <attvalue for="12" value="-39.519107269815315" />
+        </attvalues>
+      </node>
+      <node id="CRI" label="CRI">
+        <attvalues>
+          <attvalue for="0" value="CRI" />
+          <attvalue for="1" value="Costa Rica" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="934675565.84" />
+          <attvalue for="4" value="CRI" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="564911676.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-12.335153518913117" />
+          <attvalue for="12" value="39.16701511003092" />
+        </attvalues>
+      </node>
+      <node id="CZE" label="CZE">
+        <attvalues>
+          <attvalue for="0" value="CZE" />
+          <attvalue for="1" value="Czechia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="9693604436.58" />
+          <attvalue for="4" value="CZE" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="9401202942.909998" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-91.36366926336936" />
+          <attvalue for="12" value="-21.733173403822974" />
+        </attvalues>
+      </node>
+      <node id="DEU" label="Germany">
+        <attvalues>
+          <attvalue for="0" value="Germany" />
+          <attvalue for="1" value="Germany" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="85132063832.4" />
+          <attvalue for="4" value="DEU" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="45431456181.77" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-71.33810551527932" />
+          <attvalue for="12" value="-61.56860392423151" />
+        </attvalues>
+      </node>
+      <node id="DNK" label="DNK">
+        <attvalues>
+          <attvalue for="0" value="DNK" />
+          <attvalue for="1" value="Denmark" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="10137534445.73" />
+          <attvalue for="4" value="DNK" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="7964500580.29" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-85.84563338188711" />
+          <attvalue for="12" value="72.96766735598479" />
+        </attvalues>
+      </node>
+      <node id="DOM" label="DOM">
+        <attvalues>
+          <attvalue for="0" value="DOM" />
+          <attvalue for="1" value="Dominican Rep." />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2782631007.52" />
+          <attvalue for="4" value="DOM" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1511927721.7199998" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-59.94387303089306" />
+          <attvalue for="12" value="-3.5235674970007125" />
+        </attvalues>
+      </node>
+      <node id="FRA" label="France">
+        <attvalues>
+          <attvalue for="0" value="France" />
+          <attvalue for="1" value="France" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="80499418948.71" />
+          <attvalue for="4" value="FRA" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="6565745025.24" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="50.60517032598625" />
+          <attvalue for="12" value="-90.92722075753996" />
+        </attvalues>
+      </node>
+      <node id="GBR" label="United Kingdom">
+        <attvalues>
+          <attvalue for="0" value="United Kingdom" />
+          <attvalue for="1" value="United Kingdom" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="69544422685.7" />
+          <attvalue for="4" value="GBR" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="14664647116.93" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="78.2859831559544" />
+          <attvalue for="12" value="23.683575892141448" />
+        </attvalues>
+      </node>
+      <node id="GRC" label="GRC">
+        <attvalues>
+          <attvalue for="0" value="GRC" />
+          <attvalue for="1" value="Greece" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="14277150059.43" />
+          <attvalue for="4" value="GRC" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="17891437.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="76.56315358504904" />
+          <attvalue for="12" value="61.82285253120119" />
+        </attvalues>
+      </node>
+      <node id="MEX" label="Mexico">
+        <attvalues>
+          <attvalue for="0" value="Mexico" />
+          <attvalue for="1" value="Mexico" />
+          <attvalue for="2" value="North_America" />
+          <attvalue for="3" value="22090588615.57" />
+          <attvalue for="4" value="MEX" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="13572047231.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-99.0425879950142" />
+          <attvalue for="12" value="79.8518967139309" />
+        </attvalues>
+      </node>
+      <node id="NLD" label="Netherlands">
+        <attvalues>
+          <attvalue for="0" value="Netherlands" />
+          <attvalue for="1" value="Netherlands" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="102553628803.08" />
+          <attvalue for="4" value="NLD" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="41727265752.47" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="33.81895461156347" />
+          <attvalue for="12" value="-39.60385568039351" />
+        </attvalues>
+      </node>
+      <node id="SDN" label="SDN">
+        <attvalues>
+          <attvalue for="0" value="SDN" />
+          <attvalue for="1" value="Sudan (...2011)" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="7381521248.68" />
+          <attvalue for="4" value="SDN" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6400035522.26" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-6.77628004433295" />
+          <attvalue for="12" value="-73.18109751177715" />
+        </attvalues>
+      </node>
+      <node id="USA" label="United States">
+        <attvalues>
+          <attvalue for="0" value="United States" />
+          <attvalue for="1" value="USA" />
+          <attvalue for="2" value="North_America" />
+          <attvalue for="3" value="196527686468.14" />
+          <attvalue for="4" value="USA" />
+          <attvalue for="5" value="11" />
+          <attvalue for="6" value="57278817016.68" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="42.8998663525816" />
+          <attvalue for="12" value="75.89511117996918" />
+        </attvalues>
+      </node>
+      <node id="VEN" label="Venezuela">
+        <attvalues>
+          <attvalue for="0" value="Venezuela" />
+          <attvalue for="1" value="Venezuela" />
+          <attvalue for="2" value="Latin_America" />
+          <attvalue for="3" value="21277122257.73" />
+          <attvalue for="4" value="VEN" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="2921628542.04" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-88.79200842811292" />
+          <attvalue for="12" value="-0.462133283307665" />
+        </attvalues>
+      </node>
+      <node id="ARE" label="UAE">
+        <attvalues>
+          <attvalue for="0" value="UAE" />
+          <attvalue for="1" value="United Arab Emirates" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="46023404951.54" />
+          <attvalue for="4" value="ARE" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="14968894013.15" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="55.53308231098865" />
+          <attvalue for="12" value="-20.52965267376858" />
+        </attvalues>
+      </node>
+      <node id="FIN" label="FIN">
+        <attvalues>
+          <attvalue for="0" value="FIN" />
+          <attvalue for="1" value="Finland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="11945163509.45" />
+          <attvalue for="4" value="FIN" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="9965089137.15" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-56.36004483214623" />
+          <attvalue for="12" value="36.93631691259853" />
+        </attvalues>
+      </node>
+      <node id="NGA" label="Nigeria">
+        <attvalues>
+          <attvalue for="0" value="Nigeria" />
+          <attvalue for="1" value="Nigeria" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="37586905904.68" />
+          <attvalue for="4" value="NGA" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="1793743368.46" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-1.9713625431736688" />
+          <attvalue for="12" value="60.40533824648685" />
+        </attvalues>
+      </node>
+      <node id="PAK" label="PAK">
+        <attvalues>
+          <attvalue for="0" value="PAK" />
+          <attvalue for="1" value="Pakistan" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="9044006414.2" />
+          <attvalue for="4" value="PAK" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="5469657265.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-83.59957896818906" />
+          <attvalue for="12" value="74.38102955871409" />
+        </attvalues>
+      </node>
+      <node id="AGO" label="Angola">
+        <attvalues>
+          <attvalue for="0" value="Angola" />
+          <attvalue for="1" value="Angola" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="40848479243.25" />
+          <attvalue for="4" value="AGO" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="14678584449.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-50.59234892653344" />
+          <attvalue for="12" value="75.85273583217582" />
+        </attvalues>
+      </node>
+      <node id="BEL" label="BEL">
+        <attvalues>
+          <attvalue for="0" value="BEL" />
+          <attvalue for="1" value="Belgium" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="67265803616.11" />
+          <attvalue for="4" value="BEL" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="29592878298.36" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-32.003895817221476" />
+          <attvalue for="12" value="30.561583156821257" />
+        </attvalues>
+      </node>
+      <node id="CHL" label="CHL">
+        <attvalues>
+          <attvalue for="0" value="CHL" />
+          <attvalue for="1" value="Chile" />
+          <attvalue for="2" value="Latin_America" />
+          <attvalue for="3" value="9491332830.59" />
+          <attvalue for="4" value="CHL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1909722817.66" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-50.911479732383505" />
+          <attvalue for="12" value="7.128233157073424" />
+        </attvalues>
+      </node>
+      <node id="CHN" label="China">
+        <attvalues>
+          <attvalue for="0" value="China" />
+          <attvalue for="1" value="China" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="112789336910.63" />
+          <attvalue for="4" value="CHN" />
+          <attvalue for="5" value="12" />
+          <attvalue for="6" value="65532895564.1" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-64.24719532291512" />
+          <attvalue for="12" value="53.56013566786501" />
+        </attvalues>
+      </node>
+      <node id="CIV" label="CIV">
+        <attvalues>
+          <attvalue for="0" value="CIV" />
+          <attvalue for="1" value="C_e d'Ivoire" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="3810777891.64" />
+          <attvalue for="4" value="CIV" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1445489099.8700001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="56.275519769378604" />
+          <attvalue for="12" value="-97.80963682521593" />
+        </attvalues>
+      </node>
+      <node id="COG" label="COG">
+        <attvalues>
+          <attvalue for="0" value="COG" />
+          <attvalue for="1" value="Congo" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="7019625571.57" />
+          <attvalue for="4" value="COG" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="107876842.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="21.70496584152248" />
+          <attvalue for="12" value="90.20645694817438" />
+        </attvalues>
+      </node>
+      <node id="ECU" label="Ecuador">
+        <attvalues>
+          <attvalue for="0" value="Ecuador" />
+          <attvalue for="1" value="Ecuador" />
+          <attvalue for="2" value="Latin_America" />
+          <attvalue for="3" value="8483374066.28" />
+          <attvalue for="4" value="ECU" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4391123594.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-36.73234865775732" />
+          <attvalue for="12" value="19.81259680596912" />
+        </attvalues>
+      </node>
+      <node id="ESP" label="Spain">
+        <attvalues>
+          <attvalue for="0" value="Spain" />
+          <attvalue for="1" value="Spain" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="51909768783.37" />
+          <attvalue for="4" value="ESP" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="115619334.22999999" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="95.33372086462325" />
+          <attvalue for="12" value="-64.25358680134121" />
+        </attvalues>
+      </node>
+      <node id="GAB" label="GAB">
+        <attvalues>
+          <attvalue for="0" value="GAB" />
+          <attvalue for="1" value="Gabon" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="3753049085.32" />
+          <attvalue for="4" value="GAB" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="13951914.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-14.678089725748535" />
+          <attvalue for="12" value="48.35741341309742" />
+        </attvalues>
+      </node>
+      <node id="GHA" label="GHA">
+        <attvalues>
+          <attvalue for="0" value="GHA" />
+          <attvalue for="1" value="Ghana" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="221828109.5" />
+          <attvalue for="4" value="GHA" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="100676268.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-94.19142829765867" />
+          <attvalue for="12" value="-62.25911471934926" />
+        </attvalues>
+      </node>
+      <node id="IND" label="India">
+        <attvalues>
+          <attvalue for="0" value="India" />
+          <attvalue for="1" value="India" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="96701907495.39" />
+          <attvalue for="4" value="IND" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="1072997594.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-80.13810654477797" />
+          <attvalue for="12" value="-74.19431688355671" />
+        </attvalues>
+      </node>
+      <node id="ITA" label="Italy">
+        <attvalues>
+          <attvalue for="0" value="Italy" />
+          <attvalue for="1" value="Italy" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="78371407235.8" />
+          <attvalue for="4" value="ITA" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="2147765164.68" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-76.81340451017098" />
+          <attvalue for="12" value="-62.26526212360655" />
+        </attvalues>
+      </node>
+      <node id="JPN" label="Japan">
+        <attvalues>
+          <attvalue for="0" value="Japan" />
+          <attvalue for="1" value="Japan" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="116003252849.28" />
+          <attvalue for="4" value="JPN" />
+          <attvalue for="5" value="13" />
+          <attvalue for="6" value="95064936926.31" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="63.219508362843015" />
+          <attvalue for="12" value="36.34822584354788" />
+        </attvalues>
+      </node>
+      <node id="KOR" label="South Korea">
+        <attvalues>
+          <attvalue for="0" value="South Korea" />
+          <attvalue for="1" value="Rep. of Korea" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="94446652557.51" />
+          <attvalue for="4" value="KOR" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="7491173109.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-84.62567238492223" />
+          <attvalue for="12" value="-52.82515016092522" />
+        </attvalues>
+      </node>
+      <node id="NOR" label="Norway">
+        <attvalues>
+          <attvalue for="0" value="Norway" />
+          <attvalue for="1" value="Norway" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="44508309387.65" />
+          <attvalue for="4" value="NOR" />
+          <attvalue for="5" value="11" />
+          <attvalue for="6" value="27424343994.750004" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="73.61512331962894" />
+          <attvalue for="12" value="14.342928842904584" />
+        </attvalues>
+      </node>
+      <node id="SGP" label="SGP">
+        <attvalues>
+          <attvalue for="0" value="SGP" />
+          <attvalue for="1" value="Singapore" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="90087020895.92" />
+          <attvalue for="4" value="SGP" />
+          <attvalue for="5" value="11" />
+          <attvalue for="6" value="22733438938.640003" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-85.23590162157473" />
+          <attvalue for="12" value="26.092772716227614" />
+        </attvalues>
+      </node>
+      <node id="SLV" label="SLV">
+        <attvalues>
+          <attvalue for="0" value="SLV" />
+          <attvalue for="1" value="El Salvador" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1044361231.75" />
+          <attvalue for="4" value="SLV" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="40985421.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="89.89920169828233" />
+          <attvalue for="12" value="28.421046585413592" />
+        </attvalues>
+      </node>
+      <node id="STP" label="STP">
+        <attvalues>
+          <attvalue for="0" value="STP" />
+          <attvalue for="1" value="Sao Tome and Principe" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="39324456.0" />
+          <attvalue for="4" value="STP" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="38931204.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="76.27226946891548" />
+          <attvalue for="12" value="53.877883125729795" />
+        </attvalues>
+      </node>
+      <node id="SWE" label="SWE">
+        <attvalues>
+          <attvalue for="0" value="SWE" />
+          <attvalue for="1" value="Sweden" />
+          <attvalue for="2" value="Europe" />
+          <attvalue for="3" value="19583372570.24" />
+          <attvalue for="4" value="SWE" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="14015025268.68" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-62.750586267653816" />
+          <attvalue for="12" value="-25.95237551200907" />
+        </attvalues>
+      </node>
+      <node id="THA" label="THA">
+        <attvalues>
+          <attvalue for="0" value="THA" />
+          <attvalue for="1" value="Thailand" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="30230957248.23" />
+          <attvalue for="4" value="THA" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="21997678250.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="38.19845215082859" />
+          <attvalue for="12" value="32.34237901311812" />
+        </attvalues>
+      </node>
+      <node id="TTO" label="TTO">
+        <attvalues>
+          <attvalue for="0" value="TTO" />
+          <attvalue for="1" value="Trinidad and Tobago" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="10911828253.09" />
+          <attvalue for="4" value="TTO" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="1123929395.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-83.17679673422356" />
+          <attvalue for="12" value="56.556158424888224" />
+        </attvalues>
+      </node>
+      <node id="ZAF" label="ZAF">
+        <attvalues>
+          <attvalue for="0" value="ZAF" />
+          <attvalue for="1" value="South Africa" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="19686170767.08" />
+          <attvalue for="4" value="ZAF" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="1301943805.23" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-25.211881218218494" />
+          <attvalue for="12" value="90.55919332651433" />
+        </attvalues>
+      </node>
+      <node id="NZL" label="NZL">
+        <attvalues>
+          <attvalue for="0" value="NZL" />
+          <attvalue for="1" value="New Zealand" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="5130378793.82" />
+          <attvalue for="4" value="NZL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1305563269.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-3.665814139598808" />
+          <attvalue for="12" value="85.57479306734763" />
+        </attvalues>
+      </node>
+      <node id="BOL" label="BOL">
+        <attvalues>
+          <attvalue for="0" value="BOL" />
+          <attvalue for="1" value="Bolivia (Plurinational State of)" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2593014534.05" />
+          <attvalue for="4" value="BOL" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="2481783286.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="13.24401523265584" />
+          <attvalue for="12" value="21.90939910692103" />
+        </attvalues>
+      </node>
+      <node id="ISR" label="ISR">
+        <attvalues>
+          <attvalue for="0" value="ISR" />
+          <attvalue for="1" value="Israel" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="6242029025.22" />
+          <attvalue for="4" value="ISR" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="3904311743.44" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="99.56194108413763" />
+          <attvalue for="12" value="42.57101660253889" />
+        </attvalues>
+      </node>
+      <node id="LBY" label="Libya">
+        <attvalues>
+          <attvalue for="0" value="Libya" />
+          <attvalue for="1" value="Libya" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="38040487272.07" />
+          <attvalue for="4" value="LBY" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="1509195370.73" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-88.2458253692557" />
+          <attvalue for="12" value="63.4384594292286" />
+        </attvalues>
+      </node>
+      <node id="MKD" label="MKD">
+        <attvalues>
+          <attvalue for="0" value="MKD" />
+          <attvalue for="1" value="North Macedonia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="677407955.62" />
+          <attvalue for="4" value="MKD" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="470357983.33000004" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="31.84907868819667" />
+          <attvalue for="12" value="41.03221680631586" />
+        </attvalues>
+      </node>
+      <node id="SRB" label="SRB">
+        <attvalues>
+          <attvalue for="0" value="SRB" />
+          <attvalue for="1" value="Serbia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2067909964.98" />
+          <attvalue for="4" value="SRB" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1552998376.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="92.21068145998768" />
+          <attvalue for="12" value="60.16415825357578" />
+        </attvalues>
+      </node>
+      <node id="SVK" label="SVK">
+        <attvalues>
+          <attvalue for="0" value="SVK" />
+          <attvalue for="1" value="Slovakia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="8191818854.61" />
+          <attvalue for="4" value="SVK" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="7929391939.98" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="2.911261543752474" />
+          <attvalue for="12" value="-9.201040963887763" />
+        </attvalues>
+      </node>
+      <node id="SVN" label="SVN">
+        <attvalues>
+          <attvalue for="0" value="SVN" />
+          <attvalue for="1" value="Slovenia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2341457425.94" />
+          <attvalue for="4" value="SVN" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="258657629.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="90.32252628292974" />
+          <attvalue for="12" value="-87.04489914082892" />
+        </attvalues>
+      </node>
+      <node id="UGA" label="UGA">
+        <attvalues>
+          <attvalue for="0" value="UGA" />
+          <attvalue for="1" value="Uganda" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="722279427.58" />
+          <attvalue for="4" value="UGA" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="256527767.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="48.929505540130236" />
+          <attvalue for="12" value="15.031575742900088" />
+        </attvalues>
+      </node>
+      <node id="AND" label="AND">
+        <attvalues>
+          <attvalue for="0" value="AND" />
+          <attvalue for="1" value="Andorra" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="196543928.58" />
+          <attvalue for="4" value="AND" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="196080301.7" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="93.75179908719062" />
+          <attvalue for="12" value="-38.33586493557952" />
+        </attvalues>
+      </node>
+      <node id="MWI" label="MWI">
+        <attvalues>
+          <attvalue for="0" value="MWI" />
+          <attvalue for="1" value="Malawi" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="201307529.67" />
+          <attvalue for="4" value="MWI" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="147415266.02" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-51.567896964639125" />
+          <attvalue for="12" value="-47.79536086043636" />
+        </attvalues>
+      </node>
+      <node id="ZMB" label="ZMB">
+        <attvalues>
+          <attvalue for="0" value="ZMB" />
+          <attvalue for="1" value="Zambia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="542667418.98" />
+          <attvalue for="4" value="ZMB" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="401450050.99" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-10.455259368657721" />
+          <attvalue for="12" value="-92.35922128700487" />
+        </attvalues>
+      </node>
+      <node id="ARM" label="ARM">
+        <attvalues>
+          <attvalue for="0" value="ARM" />
+          <attvalue for="1" value="Armenia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="474734703.0" />
+          <attvalue for="4" value="ARM" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="279368888.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="49.280674588690175" />
+          <attvalue for="12" value="43.41336880122361" />
+        </attvalues>
+      </node>
+      <node id="AUS" label="Australia">
+        <attvalues>
+          <attvalue for="0" value="Australia" />
+          <attvalue for="1" value="Australia" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="67492929310.36" />
+          <attvalue for="4" value="AUS" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="32902511999.79" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-5.071266872224129" />
+          <attvalue for="12" value="-28.25050349876554" />
+        </attvalues>
+      </node>
+      <node id="AUT" label="AUT">
+        <attvalues>
+          <attvalue for="0" value="AUT" />
+          <attvalue for="1" value="Austria" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="11021165854.12" />
+          <attvalue for="4" value="AUT" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="9156331703.630001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-65.95470176102049" />
+          <attvalue for="12" value="-15.726745061301358" />
+        </attvalues>
+      </node>
+      <node id="AZE" label="Azerbaijan">
+        <attvalues>
+          <attvalue for="0" value="Azerbaijan" />
+          <attvalue for="1" value="Azerbaijan" />
+          <attvalue for="2" value="Former_USSR" />
+          <attvalue for="3" value="18139189905.03" />
+          <attvalue for="4" value="AZE" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="1974701812.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="4.702846680267854" />
+          <attvalue for="12" value="-81.07822891727577" />
+        </attvalues>
+      </node>
+      <node id="BLR" label="BLR">
+        <attvalues>
+          <attvalue for="0" value="BLR" />
+          <attvalue for="1" value="Belarus" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="14793054811.97" />
+          <attvalue for="4" value="BLR" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="11037715000.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="61.62699152026266" />
+          <attvalue for="12" value="79.02446740599927" />
+        </attvalues>
+      </node>
+      <node id="BRN" label="Brunei">
+        <attvalues>
+          <attvalue for="0" value="Brunei" />
+          <attvalue for="1" value="Brunei Darussalam" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="6803291495.09" />
+          <attvalue for="4" value="BRN" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3334359872.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="41.049122606383804" />
+          <attvalue for="12" value="-65.7213301998525" />
+        </attvalues>
+      </node>
+      <node id="BWA" label="BWA">
+        <attvalues>
+          <attvalue for="0" value="BWA" />
+          <attvalue for="1" value="Botswana" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="652984884.6" />
+          <attvalue for="4" value="BWA" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="642525707.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-9.366716055565377" />
+          <attvalue for="12" value="-9.80455599626356" />
+        </attvalues>
+      </node>
+      <node id="CAF" label="CAF">
+        <attvalues>
+          <attvalue for="0" value="CAF" />
+          <attvalue for="1" value="Central African Rep." />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="22422192.37" />
+          <attvalue for="4" value="CAF" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="20772965.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-71.5296966765112" />
+          <attvalue for="12" value="-44.94280311085057" />
+        </attvalues>
+      </node>
+      <node id="CHE" label="CHE">
+        <attvalues>
+          <attvalue for="0" value="CHE" />
+          <attvalue for="1" value="Switzerland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="11138362235.23" />
+          <attvalue for="4" value="CHE" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="8314991352.830001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-41.31869533223569" />
+          <attvalue for="12" value="-46.22463030584312" />
+        </attvalues>
+      </node>
+      <node id="COM" label="COM">
+        <attvalues>
+          <attvalue for="0" value="COM" />
+          <attvalue for="1" value="Comoros" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="7615083.13" />
+          <attvalue for="4" value="COM" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5301848.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-42.44135509295261" />
+          <attvalue for="12" value="90.5050865282453" />
+        </attvalues>
+      </node>
+      <node id="CPV" label="CPV">
+        <attvalues>
+          <attvalue for="0" value="CPV" />
+          <attvalue for="1" value="Cabo Verde" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="103532017.53" />
+          <attvalue for="4" value="CPV" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="70658165.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-42.974704092134154" />
+          <attvalue for="12" value="-1.5688885536326893" />
+        </attvalues>
+      </node>
+      <node id="DZA" label="Algeria">
+        <attvalues>
+          <attvalue for="0" value="Algeria" />
+          <attvalue for="1" value="Algeria" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="45982433442.93" />
+          <attvalue for="4" value="DZA" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="3408767501.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="99.33111964213498" />
+          <attvalue for="12" value="13.85874679606593" />
+        </attvalues>
+      </node>
+      <node id="EGY" label="EGY">
+        <attvalues>
+          <attvalue for="0" value="EGY" />
+          <attvalue for="1" value="Egypt" />
+          <attvalue for="2" value="Africa" />
+          <attvalue for="3" value="13674581505.97" />
+          <attvalue for="4" value="EGY" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="398810277.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="56.6978672285789" />
+          <attvalue for="12" value="-98.93949689942048" />
+        </attvalues>
+      </node>
+      <node id="ERI" label="ERI">
+        <attvalues>
+          <attvalue for="0" value="ERI" />
+          <attvalue for="1" value="Eritrea" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="27879829.34" />
+          <attvalue for="4" value="ERI" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="26997241.46" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="11.808907721095466" />
+          <attvalue for="12" value="-67.26123802184495" />
+        </attvalues>
+      </node>
+      <node id="ETH" label="ETH">
+        <attvalues>
+          <attvalue for="0" value="ETH" />
+          <attvalue for="1" value="Ethiopia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1226635785.7" />
+          <attvalue for="4" value="ETH" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1073583683.3000001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-26.77341817269665" />
+          <attvalue for="12" value="-94.86971622409013" />
+        </attvalues>
+      </node>
+      <node id="FJI" label="FJI">
+        <attvalues>
+          <attvalue for="0" value="FJI" />
+          <attvalue for="1" value="Fiji" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="490900873.0" />
+          <attvalue for="4" value="FJI" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="453175104.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-52.167509278908895" />
+          <attvalue for="12" value="79.90805204354541" />
+        </attvalues>
+      </node>
+      <node id="GMB" label="GMB">
+        <attvalues>
+          <attvalue for="0" value="GMB" />
+          <attvalue for="1" value="Gambia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="31785369.63" />
+          <attvalue for="4" value="GMB" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="27143254.68" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="68.61835421708773" />
+          <attvalue for="12" value="-70.61360387448786" />
+        </attvalues>
+      </node>
+      <node id="HKG" label="HKG">
+        <attvalues>
+          <attvalue for="0" value="HKG" />
+          <attvalue for="1" value="China, Hong Kong SAR" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="10971816786.23" />
+          <attvalue for="4" value="HKG" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="10386006704.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-62.24440320414264" />
+          <attvalue for="12" value="37.566183765110736" />
+        </attvalues>
+      </node>
+      <node id="HUN" label="HUN">
+        <attvalues>
+          <attvalue for="0" value="HUN" />
+          <attvalue for="1" value="Hungary" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="5294433978.13" />
+          <attvalue for="4" value="HUN" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="3991395979.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="59.91760747147663" />
+          <attvalue for="12" value="66.0371401565327" />
+        </attvalues>
+      </node>
+      <node id="IDN" label="Indonesia">
+        <attvalues>
+          <attvalue for="0" value="Indonesia" />
+          <attvalue for="1" value="Indonesia" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="51508396068.34" />
+          <attvalue for="4" value="IDN" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="12139583957.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-61.70292049595065" />
+          <attvalue for="12" value="-19.636418866449105" />
+        </attvalues>
+      </node>
+      <node id="IRL" label="IRL">
+        <attvalues>
+          <attvalue for="0" value="IRL" />
+          <attvalue for="1" value="Ireland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="6416958378.73" />
+          <attvalue for="4" value="IRL" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="5621106001.160001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-95.25634190792769" />
+          <attvalue for="12" value="-12.51434141196377" />
+        </attvalues>
+      </node>
+      <node id="IRN" label="Iran">
+        <attvalues>
+          <attvalue for="0" value="Iran" />
+          <attvalue for="1" value="Iran" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="52557724817.86" />
+          <attvalue for="4" value="IRN" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="20579372265.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="63.8436025403968" />
+          <attvalue for="12" value="86.13768736733456" />
+        </attvalues>
+      </node>
+      <node id="IRQ" label="Iraq">
+        <attvalues>
+          <attvalue for="0" value="Iraq" />
+          <attvalue for="1" value="Iraq" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="36207193632.57" />
+          <attvalue for="4" value="IRQ" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="714733370.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-85.47938083992746" />
+          <attvalue for="12" value="-96.16616900828186" />
+        </attvalues>
+      </node>
+      <node id="JAM" label="JAM">
+        <attvalues>
+          <attvalue for="0" value="JAM" />
+          <attvalue for="1" value="Jamaica" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1561658301.93" />
+          <attvalue for="4" value="JAM" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="1521730240.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-35.29175571587872" />
+          <attvalue for="12" value="68.07779405858" />
+        </attvalues>
+      </node>
+      <node id="JOR" label="JOR">
+        <attvalues>
+          <attvalue for="0" value="JOR" />
+          <attvalue for="1" value="Jordan" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2475196750.02" />
+          <attvalue for="4" value="JOR" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="2259107652.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="18.6694721224885" />
+          <attvalue for="12" value="43.132970439925316" />
+        </attvalues>
+      </node>
+      <node id="KAZ" label="Kazakhstan">
+        <attvalues>
+          <attvalue for="0" value="Kazakhstan" />
+          <attvalue for="1" value="Kazakhstan" />
+          <attvalue for="2" value="Former_USSR" />
+          <attvalue for="3" value="28015403071.07" />
+          <attvalue for="4" value="KAZ" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="3898735936.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-89.10686727966181" />
+          <attvalue for="12" value="23.83002708456526" />
+        </attvalues>
+      </node>
+      <node id="KWT" label="Kuwait">
+        <attvalues>
+          <attvalue for="0" value="Kuwait" />
+          <attvalue for="1" value="Kuwait" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="45183478093.53" />
+          <attvalue for="4" value="KWT" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="9442912524.26" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="1.099943596495038" />
+          <attvalue for="12" value="30.676723434296235" />
+        </attvalues>
+      </node>
+      <node id="LBN" label="LBN">
+        <attvalues>
+          <attvalue for="0" value="LBN" />
+          <attvalue for="1" value="Lebanon" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="3180653648.51" />
+          <attvalue for="4" value="LBN" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="1674184969.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-42.80763708254356" />
+          <attvalue for="12" value="-24.287994532566998" />
+        </attvalues>
+      </node>
+      <node id="LKA" label="LKA">
+        <attvalues>
+          <attvalue for="0" value="LKA" />
+          <attvalue for="1" value="Sri Lanka" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1817392471.13" />
+          <attvalue for="4" value="LKA" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="844541773.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-80.9302801743864" />
+          <attvalue for="12" value="-22.960807032090543" />
+        </attvalues>
+      </node>
+      <node id="MAC" label="MAC">
+        <attvalues>
+          <attvalue for="0" value="MAC" />
+          <attvalue for="1" value="China, Macao SAR" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="400126460.27" />
+          <attvalue for="4" value="MAC" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="335699027.23" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="80.6031420791688" />
+          <attvalue for="12" value="-7.006188317177958" />
+        </attvalues>
+      </node>
+      <node id="MAR" label="MAR">
+        <attvalues>
+          <attvalue for="0" value="MAR" />
+          <attvalue for="1" value="Morocco" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="6494640421.4" />
+          <attvalue for="4" value="MAR" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4878382.27" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="69.68894733753825" />
+          <attvalue for="12" value="-8.340538497149709" />
+        </attvalues>
+      </node>
+      <node id="MDV" label="MDV">
+        <attvalues>
+          <attvalue for="0" value="MDV" />
+          <attvalue for="1" value="Maldives" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="199332424.61" />
+          <attvalue for="4" value="MDV" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="194970125.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-46.88381140650135" />
+          <attvalue for="12" value="-5.246429930907553" />
+        </attvalues>
+      </node>
+      <node id="MMR" label="MMR">
+        <attvalues>
+          <attvalue for="0" value="MMR" />
+          <attvalue for="1" value="Myanmar" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="3241296201.95" />
+          <attvalue for="4" value="MMR" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2832096465.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="53.19302909667519" />
+          <attvalue for="12" value="-82.94402949206021" />
+        </attvalues>
+      </node>
+      <node id="MOZ" label="MOZ">
+        <attvalues>
+          <attvalue for="0" value="MOZ" />
+          <attvalue for="1" value="Mozambique" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="881415465.14" />
+          <attvalue for="4" value="MOZ" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="546126163.66" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-22.41027165084992" />
+          <attvalue for="12" value="-16.728410919300728" />
+        </attvalues>
+      </node>
+      <node id="MUS" label="MUS">
+        <attvalues>
+          <attvalue for="0" value="MUS" />
+          <attvalue for="1" value="Mauritius" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="601261962.48" />
+          <attvalue for="4" value="MUS" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="471659800.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-33.658115392247254" />
+          <attvalue for="12" value="-81.53672027270729" />
+        </attvalues>
+      </node>
+      <node id="MYS" label="Malaysia">
+        <attvalues>
+          <attvalue for="0" value="Malaysia" />
+          <attvalue for="1" value="Malaysia" />
+          <attvalue for="2" value="Asia_Pacific" />
+          <attvalue for="3" value="39511582758.42" />
+          <attvalue for="4" value="MYS" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="18739028401.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="57.99429616411919" />
+          <attvalue for="12" value="-3.9889865868352246" />
+        </attvalues>
+      </node>
+      <node id="NCL" label="NCL">
+        <attvalues>
+          <attvalue for="0" value="NCL" />
+          <attvalue for="1" value="New Caledonia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="421557615.0" />
+          <attvalue for="4" value="NCL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="313088633.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-33.38639277044" />
+          <attvalue for="12" value="-16.67741967215322" />
+        </attvalues>
+      </node>
+      <node id="NPL" label="NPL">
+        <attvalues>
+          <attvalue for="0" value="NPL" />
+          <attvalue for="1" value="Nepal" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="592780556.15" />
+          <attvalue for="4" value="NPL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="569193519.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-77.76781080629436" />
+          <attvalue for="12" value="30.95590473698394" />
+        </attvalues>
+      </node>
+      <node id="OMN" label="Oman">
+        <attvalues>
+          <attvalue for="0" value="Oman" />
+          <attvalue for="1" value="Oman" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="19715830862.96" />
+          <attvalue for="4" value="OMN" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="10332491425.67" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-13.871480231639424" />
+          <attvalue for="12" value="22.381689238371962" />
+        </attvalues>
+      </node>
+      <node id="PHL" label="PHL">
+        <attvalues>
+          <attvalue for="0" value="PHL" />
+          <attvalue for="1" value="Philippines" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="7566650213.45" />
+          <attvalue for="4" value="PHL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1520192434.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="53.325389777654095" />
+          <attvalue for="12" value="24.377607943314345" />
+        </attvalues>
+      </node>
+      <node id="POL" label="POL">
+        <attvalues>
+          <attvalue for="0" value="POL" />
+          <attvalue for="1" value="Poland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="15145560454.18" />
+          <attvalue for="4" value="POL" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="10452136941.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="13.36867772261374" />
+          <attvalue for="12" value="-76.89412788316739" />
+        </attvalues>
+      </node>
+      <node id="PRY" label="PRY">
+        <attvalues>
+          <attvalue for="0" value="PRY" />
+          <attvalue for="1" value="Paraguay" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="997013669.0" />
+          <attvalue for="4" value="PRY" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="606420243.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="20.195245541973563" />
+          <attvalue for="12" value="-37.58607956064968" />
+        </attvalues>
+      </node>
+      <node id="PSE" label="PSE">
+        <attvalues>
+          <attvalue for="0" value="PSE" />
+          <attvalue for="1" value="State of Palestine" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="774557945.04" />
+          <attvalue for="4" value="PSE" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="769042077.8399999" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-40.74026732928466" />
+          <attvalue for="12" value="1.881481385201326" />
+        </attvalues>
+      </node>
+      <node id="QAT" label="Qatar">
+        <attvalues>
+          <attvalue for="0" value="Qatar" />
+          <attvalue for="1" value="Qatar" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="42042337602.33" />
+          <attvalue for="4" value="QAT" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="17365298281.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-1.0947134345311582" />
+          <attvalue for="12" value="-17.058426887322426" />
+        </attvalues>
+      </node>
+      <node id="RUS" label="Russia">
+        <attvalues>
+          <attvalue for="0" value="Russia" />
+          <attvalue for="1" value="Russian Federation" />
+          <attvalue for="2" value="Former_USSR" />
+          <attvalue for="3" value="191710640857.85" />
+          <attvalue for="4" value="RUS" />
+          <attvalue for="5" value="18" />
+          <attvalue for="6" value="89986893085.09" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="8.439784212568696" />
+          <attvalue for="12" value="-58.537126451332135" />
+        </attvalues>
+      </node>
+      <node id="SAU" label="Saudi Arabia">
+        <attvalues>
+          <attvalue for="0" value="Saudi Arabia" />
+          <attvalue for="1" value="Saudi Arabia" />
+          <attvalue for="2" value="Middle_East" />
+          <attvalue for="3" value="63442725376.64" />
+          <attvalue for="4" value="SAU" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="10283897621.7" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="62.873797489156914" />
+          <attvalue for="12" value="87.64071704362004" />
+        </attvalues>
+      </node>
+      <node id="SYC" label="SYC">
+        <attvalues>
+          <attvalue for="0" value="SYC" />
+          <attvalue for="1" value="Seychelles" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="476196524.48" />
+          <attvalue for="4" value="SYC" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="462671415.22" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="61.03944374525426" />
+          <attvalue for="12" value="-87.28395141346033" />
+        </attvalues>
+      </node>
+      <node id="TCD" label="TCD">
+        <attvalues>
+          <attvalue for="0" value="TCD" />
+          <attvalue for="1" value="Chad" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2216236425.72" />
+          <attvalue for="4" value="TCD" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2039004493.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="2.932106113048576" />
+          <attvalue for="12" value="91.593785193267" />
+        </attvalues>
+      </node>
+      <node id="TZA" label="TZA">
+        <attvalues>
+          <attvalue for="0" value="TZA" />
+          <attvalue for="1" value="United Rep. of Tanzania" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1544298583.98" />
+          <attvalue for="4" value="TZA" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6584170.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="95.56536036752513" />
+          <attvalue for="12" value="59.713863402681284" />
+        </attvalues>
+      </node>
+      <node id="UKR" label="UKR">
+        <attvalues>
+          <attvalue for="0" value="UKR" />
+          <attvalue for="1" value="Ukraine" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="17154685086.48" />
+          <attvalue for="4" value="UKR" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="8633290745.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="50.174520679341896" />
+          <attvalue for="12" value="34.249651105727025" />
+        </attvalues>
+      </node>
+      <node id="VUT" label="VUT">
+        <attvalues>
+          <attvalue for="0" value="VUT" />
+          <attvalue for="1" value="Vanuatu" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="37772186.19" />
+          <attvalue for="4" value="VUT" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="24170198.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="57.524860779220376" />
+          <attvalue for="12" value="-78.6758893652719" />
+        </attvalues>
+      </node>
+      <node id="ZWE" label="ZWE">
+        <attvalues>
+          <attvalue for="0" value="ZWE" />
+          <attvalue for="1" value="Zimbabwe" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="341343293.81" />
+          <attvalue for="4" value="ZWE" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="319021656.2" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-88.6338728813158" />
+          <attvalue for="12" value="-23.53356639357662" />
+        </attvalues>
+      </node>
+      <node id="ARG" label="Argentina">
+        <attvalues>
+          <attvalue for="0" value="Argentina" />
+          <attvalue for="1" value="Argentina" />
+          <attvalue for="2" value="Latin_America" />
+          <attvalue for="3" value="7199253924.89" />
+          <attvalue for="4" value="ARG" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="3875787473.66" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-50.72212797343436" />
+          <attvalue for="12" value="99.62718832176361" />
+        </attvalues>
+      </node>
+      <node id="NIC" label="NIC">
+        <attvalues>
+          <attvalue for="0" value="NIC" />
+          <attvalue for="1" value="Nicaragua" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="701091861.42" />
+          <attvalue for="4" value="NIC" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="566807316.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-85.45423037813845" />
+          <attvalue for="12" value="90.25023014125429" />
+        </attvalues>
+      </node>
+      <node id="SLB" label="SLB">
+        <attvalues>
+          <attvalue for="0" value="SLB" />
+          <attvalue for="1" value="Solomon Isds" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="45202853.56" />
+          <attvalue for="4" value="SLB" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="44690746.81" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="26.318888769359845" />
+          <attvalue for="12" value="19.36902023199201" />
+        </attvalues>
+      </node>
+      <node id="ATG" label="ATG">
+        <attvalues>
+          <attvalue for="0" value="ATG" />
+          <attvalue for="1" value="Antigua and Barbuda" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="219849128.38" />
+          <attvalue for="4" value="ATG" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="64825587.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-67.07179033517068" />
+          <attvalue for="12" value="42.851009320169595" />
+        </attvalues>
+      </node>
+      <node id="BRB" label="BRB">
+        <attvalues>
+          <attvalue for="0" value="BRB" />
+          <attvalue for="1" value="Barbados" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="293270533.67" />
+          <attvalue for="4" value="BRB" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="278192930.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="95.3417471000653" />
+          <attvalue for="12" value="68.50970742740694" />
+        </attvalues>
+      </node>
+      <node id="DMA" label="DMA">
+        <attvalues>
+          <attvalue for="0" value="DMA" />
+          <attvalue for="1" value="Dominica" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="39880560.11" />
+          <attvalue for="4" value="DMA" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="38460117.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="24.643603012288068" />
+          <attvalue for="12" value="-61.73204127409608" />
+        </attvalues>
+      </node>
+      <node id="KNA" label="KNA">
+        <attvalues>
+          <attvalue for="0" value="KNA" />
+          <attvalue for="1" value="Saint Kitts and Nevis" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="77170686.42" />
+          <attvalue for="4" value="KNA" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="60036802.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-64.37981776679055" />
+          <attvalue for="12" value="41.07664430592473" />
+        </attvalues>
+      </node>
+      <node id="LCA" label="LCA">
+        <attvalues>
+          <attvalue for="0" value="LCA" />
+          <attvalue for="1" value="Saint Lucia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="2669467841.41" />
+          <attvalue for="4" value="LCA" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="2643247738.18" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="54.72741789451584" />
+          <attvalue for="12" value="-35.97171514574285" />
+        </attvalues>
+      </node>
+      <node id="SUR" label="SUR">
+        <attvalues>
+          <attvalue for="0" value="SUR" />
+          <attvalue for="1" value="Suriname" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="361378993.24" />
+          <attvalue for="4" value="SUR" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="314821455.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-7.538657787630967" />
+          <attvalue for="12" value="7.992577306302721" />
+        </attvalues>
+      </node>
+      <node id="VCT" label="VCT">
+        <attvalues>
+          <attvalue for="0" value="VCT" />
+          <attvalue for="1" value="Saint Vincent and the Grenadines" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="86784829.28" />
+          <attvalue for="4" value="VCT" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="71190903.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="24.86026690077638" />
+          <attvalue for="12" value="-84.82392501136363" />
+        </attvalues>
+      </node>
+      <node id="VGB" label="VGB">
+        <attvalues>
+          <attvalue for="0" value="VGB" />
+          <attvalue for="1" value="Br. Virgin Isds" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="551169168.82" />
+          <attvalue for="4" value="VGB" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="297167120.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="79.30255163598005" />
+          <attvalue for="12" value="-67.07469035440963" />
+        </attvalues>
+      </node>
+      <node id="FRO" label="FRO">
+        <attvalues>
+          <attvalue for="0" value="FRO" />
+          <attvalue for="1" value="Faroe Isds" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="142573172.62" />
+          <attvalue for="4" value="FRO" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="80399911.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="20.452363535407898" />
+          <attvalue for="12" value="68.87905795512484" />
+        </attvalues>
+      </node>
+      <node id="KIR" label="KIR">
+        <attvalues>
+          <attvalue for="0" value="KIR" />
+          <attvalue for="1" value="Kiribati" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="11751207.0" />
+          <attvalue for="4" value="KIR" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="9355547.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="49.37924006310058" />
+          <attvalue for="12" value="-78.85612161231512" />
+        </attvalues>
+      </node>
+      <node id="LUX" label="LUX">
+        <attvalues>
+          <attvalue for="0" value="LUX" />
+          <attvalue for="1" value="Luxembourg" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1556264173.55" />
+          <attvalue for="4" value="LUX" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="1532341231.04" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="95.05232230435871" />
+          <attvalue for="12" value="16.566501461692155" />
+        </attvalues>
+      </node>
+      <node id="MNG" label="MNG">
+        <attvalues>
+          <attvalue for="0" value="MNG" />
+          <attvalue for="1" value="Mongolia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="856017733.65" />
+          <attvalue for="4" value="MNG" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="835527192.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="82.25811854623623" />
+          <attvalue for="12" value="-98.36497909273345" />
+        </attvalues>
+      </node>
+      <node id="PNG" label="PNG">
+        <attvalues>
+          <attvalue for="0" value="PNG" />
+          <attvalue for="1" value="Papua New Guinea" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="1400570189.63" />
+          <attvalue for="4" value="PNG" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="991968983.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-35.674294874139306" />
+          <attvalue for="12" value="-52.37576034007372" />
+        </attvalues>
+      </node>
+      <node id="PYF" label="PYF">
+        <attvalues>
+          <attvalue for="0" value="PYF" />
+          <attvalue for="1" value="French Polynesia" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="325226623.0" />
+          <attvalue for="4" value="PYF" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="310491815.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-33.93327800139187" />
+          <attvalue for="12" value="43.220876762856136" />
+        </attvalues>
+      </node>
+      <node id="BGR" label="BGR">
+        <attvalues>
+          <attvalue for="0" value="BGR" />
+          <attvalue for="1" value="Bulgaria" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="5990138471.8" />
+          <attvalue for="4" value="BGR" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="3353466591.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-26.162261964203566" />
+          <attvalue for="12" value="-86.14191681192162" />
+        </attvalues>
+      </node>
+      <node id="ISL" label="ISL">
+        <attvalues>
+          <attvalue for="0" value="ISL" />
+          <attvalue for="1" value="Iceland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="696983784.27" />
+          <attvalue for="4" value="ISL" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="535379650.38" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="39.87557393012071" />
+          <attvalue for="12" value="79.94644338498537" />
+        </attvalues>
+      </node>
+      <node id="GRL" label="GRL">
+        <attvalues>
+          <attvalue for="0" value="GRL" />
+          <attvalue for="1" value="Greenland" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="127503924.71" />
+          <attvalue for="4" value="GRL" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="115477321.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="62.069314136733055" />
+          <attvalue for="12" value="84.23318724366965" />
+        </attvalues>
+      </node>
+      <node id="LAO" label="LAO">
+        <attvalues>
+          <attvalue for="0" value="LAO" />
+          <attvalue for="1" value="Lao People's Dem. Rep." />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="402387994.41" />
+          <attvalue for="4" value="LAO" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="338558222.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="-35.93731876414206" />
+          <attvalue for="12" value="-14.790759751354202" />
+        </attvalues>
+      </node>
+      <node id="GUY" label="GUY">
+        <attvalues>
+          <attvalue for="0" value="GUY" />
+          <attvalue for="1" value="Guyana" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="299916830.46" />
+          <attvalue for="4" value="GUY" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="293518538.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="18.649948877548695" />
+          <attvalue for="12" value="18.787794532562856" />
+        </attvalues>
+      </node>
+      <node id="GRD" label="GRD">
+        <attvalues>
+          <attvalue for="0" value="GRD" />
+          <attvalue for="1" value="Grenada" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="40791140.0" />
+          <attvalue for="4" value="GRD" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="39544569.0" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="1.129743957855439" />
+          <attvalue for="12" value="20.51106852932844" />
+        </attvalues>
+      </node>
+      <node id="SWZ" label="SWZ">
+        <attvalues>
+          <attvalue for="0" value="SWZ" />
+          <attvalue for="1" value="Eswatini" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="198617002.52" />
+          <attvalue for="4" value="SWZ" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="178401656.33" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="60.77380171059076" />
+          <attvalue for="12" value="8.498290778519333" />
+        </attvalues>
+      </node>
+      <node id="LSO" label="LSO">
+        <attvalues>
+          <attvalue for="0" value="LSO" />
+          <attvalue for="1" value="Lesotho" />
+          <attvalue for="2" value="Other" />
+          <attvalue for="3" value="42634022.8" />
+          <attvalue for="4" value="LSO" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="42634022.79000001" />
+          <attvalue for="7" value="50.0" />
+          <attvalue for="8" value="0.7" />
+          <attvalue for="9" value="0.3" />
+          <attvalue for="10" value="0.3" />
+          <attvalue for="11" value="68.96221008611468" />
+          <attvalue for="12" value="-65.97895868277791" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="BHS" target="MDV" id="0" weight="46593937.0">
+        <attvalues>
+          <attvalue for="13" value="17.656981004797068" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BRA" target="BOL" id="1" weight="1843242271.0">
+        <attvalues>
+          <attvalue for="13" value="21.334791962230643" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BRA" target="LCA" id="2" weight="2431922830.0">
+        <attvalues>
+          <attvalue for="13" value="21.61194806987256" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="JPN" id="3" weight="1785184089.0">
+        <attvalues>
+          <attvalue for="13" value="21.30278737851297" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="USA" id="4" weight="32022988937.0">
+        <attvalues>
+          <attvalue for="13" value="24.189719886129783" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="DNK" id="5" weight="499360749.0">
+        <attvalues>
+          <attvalue for="13" value="20.028839338408076" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="DZA" id="6" weight="3308758812.0">
+        <attvalues>
+          <attvalue for="13" value="21.91983897504567" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="NOR" id="7" weight="2832186084.55">
+        <attvalues>
+          <attvalue for="13" value="21.76431471879363" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CAN" target="GBR" id="8" weight="2327484396.0">
+        <attvalues>
+          <attvalue for="13" value="21.568053863333628" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CRI" target="USA" id="9" weight="564911676.0">
+        <attvalues>
+          <attvalue for="13" value="20.152179952997056" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="KAZ" id="10" weight="237584068.0">
+        <attvalues>
+          <attvalue for="13" value="19.286032093541536" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="DEU" id="11" weight="661770812.78">
+        <attvalues>
+          <attvalue for="13" value="20.31042985121003" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="POL" id="12" weight="580212887.0">
+        <attvalues>
+          <attvalue for="13" value="20.178905642434863" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="AUT" id="13" weight="691196212.0">
+        <attvalues>
+          <attvalue for="13" value="20.353934296561796" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="RUS" id="14" weight="4677801390.0">
+        <attvalues>
+          <attvalue for="13" value="22.26609404824303" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="SVK" id="15" weight="1283220213.0">
+        <attvalues>
+          <attvalue for="13" value="20.972638547757935" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="AZE" id="16" weight="687501748.0">
+        <attvalues>
+          <attvalue for="13" value="20.348574931501766" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CZE" target="NOR" id="17" weight="581915612.13">
+        <attvalues>
+          <attvalue for="13" value="20.18183600056098" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="NOR" id="18" weight="6261190081.990001">
+        <attvalues>
+          <attvalue for="13" value="22.557636113093807" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="IRL" id="19" weight="183986086.26000002">
+        <attvalues>
+          <attvalue for="13" value="19.030370699997082" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="LUX" id="20" weight="92995377.04">
+        <attvalues>
+          <attvalue for="13" value="18.348060351387897" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="CHE" id="21" weight="3385501719.94">
+        <attvalues>
+          <attvalue for="13" value="21.94276795121653" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="AUT" id="22" weight="3287835726.25">
+        <attvalues>
+          <attvalue for="13" value="21.913495351593575" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="RUS" id="23" weight="17995518342.76">
+        <attvalues>
+          <attvalue for="13" value="23.613388582939464" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="SVK" id="24" weight="263044880.11">
+        <attvalues>
+          <attvalue for="13" value="19.387835226191246" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="DNK" id="25" weight="841284071.42">
+        <attvalues>
+          <attvalue for="13" value="20.550439940236753" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DEU" target="NLD" id="26" weight="12458329083.22">
+        <attvalues>
+          <attvalue for="13" value="23.245655238923142" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DNK" target="SWE" id="27" weight="3047357702.0">
+        <attvalues>
+          <attvalue for="13" value="21.837540725202476" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DNK" target="NOR" id="28" weight="2066087560.08">
+        <attvalues>
+          <attvalue for="13" value="21.448922588681878" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DNK" target="IRL" id="29" weight="271872997.79">
+        <attvalues>
+          <attvalue for="13" value="19.42084559900772" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DNK" target="GBR" id="30" weight="1238537500.0">
+        <attvalues>
+          <attvalue for="13" value="20.937197085805483" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DOM" target="VEN" id="31" weight="763445688.04">
+        <attvalues>
+          <attvalue for="13" value="20.45335254589503" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DOM" target="USA" id="32" weight="748482033.68">
+        <attvalues>
+          <attvalue for="13" value="20.433557759772384" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="CHE" id="33" weight="660932464.02">
+        <attvalues>
+          <attvalue for="13" value="20.30916222167331" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="AND" id="34" weight="37964387.65">
+        <attvalues>
+          <attvalue for="13" value="17.452159137510222" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="JOR" id="35" weight="153423767.0">
+        <attvalues>
+          <attvalue for="13" value="18.848714376225118" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="LBN" id="36" weight="475345024.0">
+        <attvalues>
+          <attvalue for="13" value="19.979551466742105" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="NOR" id="37" weight="5221549801.57">
+        <attvalues>
+          <attvalue for="13" value="22.376060091819813" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FRA" target="LUX" id="38" weight="16529581.0">
+        <attvalues>
+          <attvalue for="13" value="16.620662182121155" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GBR" target="SWE" id="39" weight="2431114553.0">
+        <attvalues>
+          <attvalue for="13" value="21.611615653342128" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GBR" target="NOR" id="40" weight="5142410133.68">
+        <attvalues>
+          <attvalue for="13" value="22.36078770431293" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GBR" target="IRL" id="41" weight="3515187153.07">
+        <attvalues>
+          <attvalue for="13" value="21.980358605192745" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GBR" target="ZWE" id="42" weight="9913381.18">
+        <attvalues>
+          <attvalue for="13" value="16.109396137686577" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GRC" target="VCT" id="43" weight="17891437.0">
+        <attvalues>
+          <attvalue for="13" value="16.69983283235521" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="MEX" target="USA" id="44" weight="13572047231.0">
+        <attvalues>
+          <attvalue for="13" value="23.33127816396844" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="CAF" id="45" weight="20772965.0">
+        <attvalues>
+          <attvalue for="13" value="16.849162987775482" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="CPV" id="46" weight="70658165.0">
+        <attvalues>
+          <attvalue for="13" value="18.07336424427963" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="IRL" id="47" weight="332351009.4">
+        <attvalues>
+          <attvalue for="13" value="19.621702228615742" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="LUX" id="48" weight="104636194.0">
+        <attvalues>
+          <attvalue for="13" value="18.466000082244438" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="CHE" id="49" weight="924250354.85">
+        <attvalues>
+          <attvalue for="13" value="20.644493540795818" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NLD" target="BEL" id="50" weight="27816267981.0">
+        <attvalues>
+          <attvalue for="13" value="24.04888686570105" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SDN" target="IDN" id="51" weight="667324348.0">
+        <attvalues>
+          <attvalue for="13" value="20.31878676604374" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SDN" target="CHN" id="52" weight="4645112617.49">
+        <attvalues>
+          <attvalue for="13" value="22.259081454018414" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SDN" target="ERI" id="53" weight="19288674.46">
+        <attvalues>
+          <attvalue for="13" value="16.775028717931338" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SDN" target="JPN" id="54" weight="1068309882.31">
+        <attvalues>
+          <attvalue for="13" value="20.789343688310183" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="FIN" id="55" weight="763603642.0">
+        <attvalues>
+          <attvalue for="13" value="20.453559420626906" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="LBN" id="56" weight="778312599.0">
+        <attvalues>
+          <attvalue for="13" value="20.47263880092873" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="BOL" id="57" weight="157498158.0">
+        <attvalues>
+          <attvalue for="13" value="18.87492432727276" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="TCD" id="58" weight="2039004493.0">
+        <attvalues>
+          <attvalue for="13" value="21.43572753255788" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="ECU" id="59" weight="4391123594.0">
+        <attvalues>
+          <attvalue for="13" value="22.202850975476707" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="ARG" id="60" weight="1785142734.0">
+        <attvalues>
+          <attvalue for="13" value="21.30276421256653" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="USA" target="JAM" id="61" weight="455701919.0">
+        <attvalues>
+          <attvalue for="13" value="19.937349469523458" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="GUY" id="62" weight="79636950.0">
+        <attvalues>
+          <attvalue for="13" value="18.19298875164587" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="BOL" id="63" weight="300120935.0">
+        <attvalues>
+          <attvalue for="13" value="19.519696071389436" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="GRD" id="64" weight="8245964.0">
+        <attvalues>
+          <attvalue for="13" value="15.925234547757801" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="NIC" id="65" weight="566807316.0">
+        <attvalues>
+          <attvalue for="13" value="20.15552997501293" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="BRB" id="66" weight="11644407.0">
+        <attvalues>
+          <attvalue for="13" value="16.270336622739105" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="PRY" id="67" weight="359483155.0">
+        <attvalues>
+          <attvalue for="13" value="19.700177880063855" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="JAM" id="68" weight="634128542.0">
+        <attvalues>
+          <attvalue for="13" value="20.267762241062012" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="HKG" id="69" weight="182351992.0">
+        <attvalues>
+          <attvalue for="13" value="19.021449404690358" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="VEN" target="DMA" id="70" weight="15763593.0">
+        <attvalues>
+          <attvalue for="13" value="16.57321366208082" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="ETH" id="71" weight="201208312.6">
+        <attvalues>
+          <attvalue for="13" value="19.11985131541573" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="THA" id="72" weight="6436228197.0">
+        <attvalues>
+          <attvalue for="13" value="22.585208521942697" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="PAK" id="73" weight="2591437016.0">
+        <attvalues>
+          <attvalue for="13" value="21.67547839161357" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="UGA" id="74" weight="256527767.0">
+        <attvalues>
+          <attvalue for="13" value="19.36274747402564" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="MDV" id="75" weight="101105478.0">
+        <attvalues>
+          <attvalue for="13" value="18.431674876389724" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="JPN" id="76" weight="4934452444.0">
+        <attvalues>
+          <attvalue for="13" value="22.319507550281948" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARE" target="SYC" id="77" weight="447934798.55">
+        <attvalues>
+          <attvalue for="13" value="19.920158243069015" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FIN" target="SWE" id="78" weight="1299256335.0">
+        <attvalues>
+          <attvalue for="13" value="20.985057888500545" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FIN" target="NOR" id="79" weight="562424292.15">
+        <attvalues>
+          <attvalue for="13" value="20.147767093029252" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FIN" target="KAZ" id="80" weight="405553804.0">
+        <attvalues>
+          <attvalue for="13" value="19.82076411075692" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FIN" target="POL" id="81" weight="582690360.0">
+        <attvalues>
+          <attvalue for="13" value="20.183166490016642" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FIN" target="RUS" id="82" weight="6351560704.0">
+        <attvalues>
+          <attvalue for="13" value="22.57196639996694" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="CIV" id="83" weight="1437176141.46">
+        <attvalues>
+          <attvalue for="13" value="21.08594601305194" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="GHA" id="84" weight="100676268.0">
+        <attvalues>
+          <attvalue for="13" value="18.427420669539163" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="BWA" id="85" weight="106088910.0">
+        <attvalues>
+          <attvalue for="13" value="18.47978808351332" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="BRB" id="86" weight="42298121.0">
+        <attvalues>
+          <attvalue for="13" value="17.560253245867802" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="ERI" id="87" weight="7708567.0">
+        <attvalues>
+          <attvalue for="13" value="15.85784299547451" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NGA" target="AND" id="88" weight="99795361.0">
+        <attvalues>
+          <attvalue for="13" value="18.4186322672559" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="PAK" target="SAU" id="89" weight="2878220249.0">
+        <attvalues>
+          <attvalue for="13" value="21.780437971322876" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AGO" target="STP" id="90" weight="16896636.0">
+        <attvalues>
+          <attvalue for="13" value="16.64262516600851" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AGO" target="CHN" id="91" weight="14661687813.0">
+        <attvalues>
+          <attvalue for="13" value="23.40850365733725" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BEL" target="CHE" id="92" weight="523737081.36">
+        <attvalues>
+          <attvalue for="13" value="20.076500365144675" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BEL" target="LUX" id="93" weight="1252873236.0">
+        <attvalues>
+          <attvalue for="13" value="20.94870534014479" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHL" target="ARG" id="94" weight="1909722817.66">
+        <attvalues>
+          <attvalue for="13" value="21.37022394735344" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="LUX" id="95" weight="14043414.0">
+        <attvalues>
+          <attvalue for="13" value="16.457664160603674" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="OMN" id="96" weight="5005825469.0">
+        <attvalues>
+          <attvalue for="13" value="22.33386816518522" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="MNG" id="97" weight="464011308.0">
+        <attvalues>
+          <attvalue for="13" value="19.955419482738343" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="IRN" id="98" weight="10556396137.0">
+        <attvalues>
+          <attvalue for="13" value="23.07999778216642" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="KOR" id="99" weight="5756701865.0">
+        <attvalues>
+          <attvalue for="13" value="22.47363055495207" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="RUS" id="100" weight="9340966782.0">
+        <attvalues>
+          <attvalue for="13" value="22.95767559378755" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="MAC" id="101" weight="213457114.61">
+        <attvalues>
+          <attvalue for="13" value="19.17894650680375" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="AUS" id="102" weight="6512705990.0">
+        <attvalues>
+          <attvalue for="13" value="22.597020873621645" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="SGP" id="103" weight="5337585956.0">
+        <attvalues>
+          <attvalue for="13" value="22.398039319727452" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHN" target="HKG" id="104" weight="3024401098.0">
+        <attvalues>
+          <attvalue for="13" value="21.829978925026182" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CIV" target="GMB" id="105" weight="8312958.41">
+        <attvalues>
+          <attvalue for="13" value="15.933326229787482" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="COG" target="STP" id="106" weight="22034568.0">
+        <attvalues>
+          <attvalue for="13" value="16.908123096275688" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="COG" target="ISL" id="107" weight="85842274.0">
+        <attvalues>
+          <attvalue for="13" value="18.268022158731423" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ESP" target="AND" id="108" weight="58320553.05">
+        <attvalues>
+          <attvalue for="13" value="17.88146514579102" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ESP" target="LCA" id="109" weight="57298781.18">
+        <attvalues>
+          <attvalue for="13" value="17.86378992805597" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GAB" target="GMB" id="110" weight="13951914.0">
+        <attvalues>
+          <attvalue for="13" value="16.451127332795824" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IND" target="NPL" id="111" weight="569193519.0">
+        <attvalues>
+          <attvalue for="13" value="20.15973103971601" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IND" target="LCA" id="112" weight="25736159.0">
+        <attvalues>
+          <attvalue for="13" value="17.063407564854007" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IND" target="MDV" id="113" weight="6408116.0">
+        <attvalues>
+          <attvalue for="13" value="15.673076025990616" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IND" target="MUS" id="114" weight="471659800.0">
+        <attvalues>
+          <attvalue for="13" value="19.971768523083814" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ITA" target="AUT" id="115" weight="874592577.38">
+        <attvalues>
+          <attvalue for="13" value="20.58926871117647" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ITA" target="LBN" id="116" weight="420527346.0">
+        <attvalues>
+          <attvalue for="13" value="19.857020069745385" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ITA" target="CHE" id="117" weight="585852533.43">
+        <attvalues>
+          <attvalue for="13" value="20.18857866814231" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ITA" target="SVK" id="118" weight="266792707.87">
+        <attvalues>
+          <attvalue for="13" value="19.401982543558862" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="AUS" id="119" weight="22819946602.0">
+        <attvalues>
+          <attvalue for="13" value="23.850900841456482" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="KWT" id="120" weight="8960949727.0">
+        <attvalues>
+          <attvalue for="13" value="22.916142054744597" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="HKG" id="121" weight="382672970.0">
+        <attvalues>
+          <attvalue for="13" value="19.762691320778647" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="BRN" id="122" weight="3334359872.0">
+        <attvalues>
+          <attvalue for="13" value="21.927546555761815" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="IDN" id="123" weight="10573547549.0">
+        <attvalues>
+          <attvalue for="13" value="23.081621204927988" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="QAT" id="124" weight="15893303824.0">
+        <attvalues>
+          <attvalue for="13" value="23.48916371438518" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="OMN" id="125" weight="3278946099.0">
+        <attvalues>
+          <attvalue for="13" value="21.91078789673542" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="MYS" id="126" weight="6825484822.0">
+        <attvalues>
+          <attvalue for="13" value="22.64392921183147" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="IRN" id="127" weight="9178434355.0">
+        <attvalues>
+          <attvalue for="13" value="22.94012247757826" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JPN" target="RUS" id="128" weight="6029344691.0">
+        <attvalues>
+          <attvalue for="13" value="22.519904167153125" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="KOR" target="PYF" id="129" weight="131677018.0">
+        <attvalues>
+          <attvalue for="13" value="18.695862656422936" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="KOR" target="HKG" id="130" weight="1602794226.0">
+        <attvalues>
+          <attvalue for="13" value="21.195014334897966" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NOR" target="IRL" id="131" weight="958334778.54">
+        <attvalues>
+          <attvalue for="13" value="20.680707731611694" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NOR" target="FRO" id="132" weight="80399911.0">
+        <attvalues>
+          <attvalue for="13" value="18.202523639621234" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NOR" target="ISL" id="133" weight="218450324.38">
+        <attvalues>
+          <attvalue for="13" value="19.202069202854773" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NOR" target="SWE" id="134" weight="3499395414.68">
+        <attvalues>
+          <attvalue for="13" value="21.975856052143644" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="FJI" id="135" weight="443819557.0">
+        <attvalues>
+          <attvalue for="13" value="19.910928636892372" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="MYS" id="136" weight="9943239465.0">
+        <attvalues>
+          <attvalue for="13" value="23.020158706532442" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="MAC" id="137" weight="122241912.62">
+        <attvalues>
+          <attvalue for="13" value="18.621512537873826" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="MDV" id="138" weight="40862594.0">
+        <attvalues>
+          <attvalue for="13" value="17.525725654881892" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="THA" id="139" weight="2447791274.0">
+        <attvalues>
+          <attvalue for="13" value="21.618451934480962" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="VUT" id="140" weight="24170198.0">
+        <attvalues>
+          <attvalue for="13" value="17.000630985992895" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="NCL" id="141" weight="313088633.0">
+        <attvalues>
+          <attvalue for="13" value="19.5619968841366" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="SLB" id="142" weight="44062713.02">
+        <attvalues>
+          <attvalue for="13" value="17.601124495716455" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="PYF" id="143" weight="178814797.0">
+        <attvalues>
+          <attvalue for="13" value="19.001861180142566" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SGP" target="HKG" id="144" weight="3837761839.0">
+        <attvalues>
+          <attvalue for="13" value="22.06815517945386" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SLV" target="LCA" id="145" weight="40985421.0">
+        <attvalues>
+          <attvalue for="13" value="17.52872700046618" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SWE" target="RUS" id="146" weight="3491345580.0">
+        <attvalues>
+          <attvalue for="13" value="21.973553052149303" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SWE" target="GRL" id="147" weight="115477321.0">
+        <attvalues>
+          <attvalue for="13" value="18.564584722327314" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SWE" target="ISL" id="148" weight="131078363.0">
+        <attvalues>
+          <attvalue for="13" value="18.691305900789324" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="MMR" id="149" weight="2832096465.0">
+        <attvalues>
+          <attvalue for="13" value="21.764283075050866" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="QAT" id="150" weight="1471994457.0">
+        <attvalues>
+          <attvalue for="13" value="21.109884092300355" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="MYS" id="151" weight="1719675603.0">
+        <attvalues>
+          <attvalue for="13" value="21.265401507658535" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="OMN" id="152" weight="2039567411.0">
+        <attvalues>
+          <attvalue for="13" value="21.436003569374957" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="SAU" id="153" weight="3440067499.0">
+        <attvalues>
+          <attvalue for="13" value="21.95875693023223" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="AUS" id="154" weight="1271699122.0">
+        <attvalues>
+          <attvalue for="13" value="20.96361973536268" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="THA" target="LAO" id="155" weight="338558222.0">
+        <attvalues>
+          <attvalue for="13" value="19.640206638480002" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="GRD" id="156" weight="31298605.0">
+        <attvalues>
+          <attvalue for="13" value="17.259084117777377" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="JAM" id="157" weight="421118840.0">
+        <attvalues>
+          <attvalue for="13" value="19.858425634472734" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="GUY" id="158" weight="149918976.0">
+        <attvalues>
+          <attvalue for="13" value="18.82560555279183" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="SUR" id="159" weight="212816100.0">
+        <attvalues>
+          <attvalue for="13" value="19.17593897516348" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="DMA" id="160" weight="17907739.0">
+        <attvalues>
+          <attvalue for="13" value="16.700743579586714" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="LCA" id="161" weight="87304547.0">
+        <attvalues>
+          <attvalue for="13" value="18.2849131156728" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="VCT" id="162" weight="53299466.0">
+        <attvalues>
+          <attvalue for="13" value="17.79143688908607" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="TTO" target="BRB" id="163" weight="150265122.0">
+        <attvalues>
+          <attvalue for="13" value="18.82791177856075" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZAF" target="ZWE" id="164" weight="187177980.11">
+        <attvalues>
+          <attvalue for="13" value="19.04757049281408" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZAF" target="MOZ" id="165" weight="357293349.0">
+        <attvalues>
+          <attvalue for="13" value="19.694067711009634" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZAF" target="BWA" id="166" weight="536436797.0">
+        <attvalues>
+          <attvalue for="13" value="20.10045930880851" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZAF" target="LSO" id="167" weight="42634022.79000001">
+        <attvalues>
+          <attvalue for="13" value="17.56816317298047" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZAF" target="SWZ" id="168" weight="178401656.33">
+        <attvalues>
+          <attvalue for="13" value="18.9995480680334" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="NZL" target="AUS" id="169" weight="1305563269.0">
+        <attvalues>
+          <attvalue for="13" value="20.989900409119073" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BOL" target="ARG" id="170" weight="180921922.0">
+        <attvalues>
+          <attvalue for="13" value="19.013576131524726" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ISR" target="CHE" id="171" weight="780768742.6">
+        <attvalues>
+          <attvalue for="13" value="20.475789561011887" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ISR" target="PSE" id="172" weight="769042077.8399999">
+        <attvalues>
+          <attvalue for="13" value="20.460656244880564" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ISR" target="AZE" id="173" weight="1235936635.0">
+        <attvalues>
+          <attvalue for="13" value="20.935094929295627" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ISR" target="KAZ" id="174" weight="1118564288.0">
+        <attvalues>
+          <attvalue for="13" value="20.835311815114817" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="LBY" target="IRL" id="175" weight="359373976.1">
+        <attvalues>
+          <attvalue for="13" value="19.699874123181402" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="LBY" target="CHE" id="176" weight="658342253.63">
+        <attvalues>
+          <attvalue for="13" value="20.30523549787628" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="LBY" target="AUT" id="177" weight="491479141.0">
+        <attvalues>
+          <attvalue for="13" value="20.012930059214582" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="MKD" target="RUS" id="178" weight="470357983.33000004">
+        <attvalues>
+          <attvalue for="13" value="19.96900463153315" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SRB" target="RUS" id="179" weight="1552998376.0">
+        <attvalues>
+          <attvalue for="13" value="21.163453336038366" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SVK" target="RUS" id="180" weight="4432338733.0">
+        <attvalues>
+          <attvalue for="13" value="22.21219321262246" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SVK" target="HUN" id="181" weight="371861705.0">
+        <attvalues>
+          <attvalue for="13" value="19.734032585053743" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SVK" target="POL" id="182" weight="398835493.0">
+        <attvalues>
+          <attvalue for="13" value="19.80405959409753" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SVK" target="AUT" id="183" weight="913298208.0">
+        <attvalues>
+          <attvalue for="13" value="20.632573010639508" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SVN" target="AUT" id="184" weight="258657629.0">
+        <attvalues>
+          <attvalue for="13" value="19.37101585330211" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="MWI" target="MOZ" id="185" weight="147415266.02">
+        <attvalues>
+          <attvalue for="13" value="18.80876410779692" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ZMB" target="KWT" id="186" weight="401450050.99">
+        <attvalues>
+          <attvalue for="13" value="19.810593680100503" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ARM" target="RUS" id="187" weight="279368888.0">
+        <attvalues>
+          <attvalue for="13" value="19.44804364926737" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AUS" target="PNG" id="188" weight="991968983.0">
+        <attvalues>
+          <attvalue for="13" value="20.71520239863132" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AUS" target="SLB" id="189" weight="628033.79">
+        <attvalues>
+          <attvalue for="13" value="13.35035084200509" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AUT" target="IRQ" id="190" weight="580901831.0">
+        <attvalues>
+          <attvalue for="13" value="20.180092336684762" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AUT" target="HUN" id="191" weight="767172838.0">
+        <attvalues>
+          <attvalue for="13" value="20.458222678143514" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AUT" target="KAZ" id="192" weight="1291197541.0">
+        <attvalues>
+          <attvalue for="13" value="20.97883595182263" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="AZE" target="LUX" id="193" weight="51263429.0">
+        <attvalues>
+          <attvalue for="13" value="17.752488190434494" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BLR" target="RUS" id="194" weight="11037715000.0">
+        <attvalues>
+          <attvalue for="13" value="23.124583881826073" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHE" target="KAZ" id="195" weight="548669115.0">
+        <attvalues>
+          <attvalue for="13" value="20.123006114678745" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="CHE" target="PRY" id="196" weight="246937088.0">
+        <attvalues>
+          <attvalue for="13" value="19.324644161745738" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="COM" target="BGR" id="197" weight="5301848.0">
+        <attvalues>
+          <attvalue for="13" value="15.483566185606614" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="DZA" target="ISL" id="198" weight="100008689.0">
+        <attvalues>
+          <attvalue for="13" value="18.42076764017678" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="EGY" target="JOR" id="199" weight="398810277.0">
+        <attvalues>
+          <attvalue for="13" value="19.803996368036806" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ETH" target="SAU" id="200" weight="872375370.7">
+        <attvalues>
+          <attvalue for="13" value="20.586730361379733" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="FJI" target="KIR" id="201" weight="9355547.0">
+        <attvalues>
+          <attvalue for="13" value="16.05148009427506" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="GMB" target="MAR" id="202" weight="4878382.27">
+        <attvalues>
+          <attvalue for="13" value="15.400324425807163" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="HKG" target="MYS" id="203" weight="250628511.0">
+        <attvalues>
+          <attvalue for="13" value="19.339482368894508" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="HKG" target="RUS" id="204" weight="206684008.0">
+        <attvalues>
+          <attvalue for="13" value="19.146701658330805" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="HKG" target="IDN" id="205" weight="898712060.0">
+        <attvalues>
+          <attvalue for="13" value="20.61647325303482" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="HUN" target="RUS" id="206" weight="2852361436.0">
+        <attvalues>
+          <attvalue for="13" value="21.771413062534677" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IRN" target="LKA" id="207" weight="844541773.0">
+        <attvalues>
+          <attvalue for="13" value="20.554304758944916" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="IRQ" target="JOR" id="208" weight="133831539.0">
+        <attvalues>
+          <attvalue for="13" value="18.71209240284227" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JAM" target="BRB" id="209" weight="10780939.0">
+        <attvalues>
+          <attvalue for="13" value="16.193290318159324" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="JOR" target="SAU" id="210" weight="1573042069.0">
+        <attvalues>
+          <attvalue for="13" value="21.176277205738018" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="KAZ" target="VGB" id="211" weight="297167120.0">
+        <attvalues>
+          <attvalue for="13" value="19.509805235482094" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="KWT" target="ZWE" id="212" weight="80512746.27">
+        <attvalues>
+          <attvalue for="13" value="18.20392608103269" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="MOZ" target="ZWE" id="213" weight="41417548.64">
+        <attvalues>
+          <attvalue for="13" value="17.539215253321302" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="OMN" target="SYC" id="214" weight="8152446.67">
+        <attvalues>
+          <attvalue for="13" value="15.9138287677351" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="PHL" target="SAU" id="215" weight="1520192434.0">
+        <attvalues>
+          <attvalue for="13" value="21.14210276576493" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="POL" target="RUS" id="216" weight="8890398201.0">
+        <attvalues>
+          <attvalue for="13" value="22.90823767759507" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="RUS" target="UKR" id="217" weight="8633290745.0">
+        <attvalues>
+          <attvalue for="13" value="22.878891584075873" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="RUS" target="BRB" id="218" weight="25161598.0">
+        <attvalues>
+          <attvalue for="13" value="17.04082954103623" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="RUS" target="MNG" id="219" weight="371515884.0">
+        <attvalues>
+          <attvalue for="13" value="19.733102180292736" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="RUS" target="BGR" id="220" weight="3348164743.0">
+        <attvalues>
+          <attvalue for="13" value="21.931678195053593" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SYC" target="TZA" id="221" weight="6584170.0">
+        <attvalues>
+          <attvalue for="13" value="15.700178993055237" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ATG" target="DMA" id="222" weight="4788785.0">
+        <attvalues>
+          <attvalue for="13" value="15.38178749258816" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="ATG" target="KNA" id="223" weight="60036802.0">
+        <attvalues>
+          <attvalue for="13" value="17.910468315477043" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="BRB" target="SUR" id="224" weight="38042743.0">
+        <attvalues>
+          <attvalue for="13" value="17.454220927635053" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+      <edge source="SUR" target="GUY" id="225" weight="63962612.0">
+        <attvalues>
+          <attvalue for="13" value="17.973809298754077" />
+          <attvalue for="14" value="10.0" />
+          <attvalue for="15" value="0.5" />
+          <attvalue for="16" value="0.5" />
+          <attvalue for="17" value="0.5" />
+          <attvalue for="18" value="0.7" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

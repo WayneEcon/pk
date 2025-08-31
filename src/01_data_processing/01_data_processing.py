@@ -295,7 +295,7 @@ def generate_data_summary(df, output_dir):
     }).round(2)
     
     yearly_stats.columns = ['记录数', '总贸易额(美元)', '平均贸易额(美元)', '报告国数', '伙伴国数']
-    yearly_stats['总贸易额(十亿美元)'] = yearly_stats['总贸易额(美元)'] / 1e9
+    yearly_stats['总贸易额(亿美元)'] = yearly_stats['总贸易额(美元)'] / 1e8
     
     # 产品统计
     product_stats = df.groupby(['product_code', 'product_name']).agg({
@@ -304,23 +304,17 @@ def generate_data_summary(df, output_dir):
     }).round(2)
     
     product_stats.columns = ['记录数', '总贸易额(美元)', '开始年', '结束年']
-    product_stats['总贸易额(十亿美元)'] = product_stats['总贸易额(美元)'] / 1e9
+    product_stats['总贸易额(亿美元)'] = product_stats['总贸易额(美元)'] / 1e8
     
     # 主要贸易国统计（按总贸易额排序）
     country_stats = df.groupby(['reporter', 'reporter_name'])['trade_value_raw_usd'].sum().sort_values(ascending=False).head(20)
-    country_stats = country_stats / 1e9  # 转换为十亿美元
-    country_stats.name = '总出口额(十亿美元)'
+    country_stats = country_stats / 1e8  # 转换为亿美元
+    country_stats.name = '总出口额(亿美元)'
     
-    # 保存统计结果
-    with pd.ExcelWriter(output_dir / 'tables' / 'data_summary.xlsx') as writer:
-        yearly_stats.to_excel(writer, sheet_name='年度统计')
-        product_stats.to_excel(writer, sheet_name='产品统计')
-        country_stats.to_excel(writer, sheet_name='主要出口国')
-    
-    # 保存CSV格式
-    yearly_stats.to_csv(output_dir / 'tables' / 'yearly_statistics.csv')
-    product_stats.to_csv(output_dir / 'tables' / 'product_statistics.csv')
-    country_stats.to_csv(output_dir / 'tables' / 'top_exporters.csv')
+    # 保存CSV格式（替代原来的XLSX文件的三个sheet）
+    yearly_stats.to_csv(output_dir / 'tables' / 'yearly_statistics.csv')  # 年度统计sheet
+    product_stats.to_csv(output_dir / 'tables' / 'product_statistics.csv')  # 产品统计sheet  
+    country_stats.to_csv(output_dir / 'tables' / 'top_exporters.csv')  # 主要出口国sheet
     
     print("统计摘要已保存到 outputs/tables/ 目录")
     

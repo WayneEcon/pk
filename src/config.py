@@ -21,13 +21,13 @@ PROJECT_ROOT = Path(__file__).parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw_data"
 PROCESSED_DATA_DIR = DATA_DIR / "processed_data"
-NETWORKS_DIR = PROJECT_ROOT / "src" / "02_net_analysis" / "outputs" / "networks"  # 网络数据输出到02模块
+NETWORKS_DIR = PROJECT_ROOT / "src" / "02_network_construction" / "outputs" / "networks"  # 网络数据输出到02模块
 
 # 输出目录  
 OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 FIGURES_DIR = OUTPUTS_DIR / "figures"
 TABLES_DIR = OUTPUTS_DIR / "tables"
-NETWORK_STATS_DIR = PROJECT_ROOT / "src" / "02_net_analysis" / "outputs" / "network_stats"  # 网络统计输出到02模块
+NETWORK_STATS_DIR = PROJECT_ROOT / "src" / "02_network_construction" / "outputs" / "network_stats"  # 网络统计输出到02模块
 
 # 日志目录
 LOGS_DIR = PROJECT_ROOT / "logs"
@@ -146,11 +146,6 @@ DISPARITY_FILTER_PARAMS = {
     'direction': 'undirected'        # 处理方向：'undirected', 'in', 'out'
 }
 
-# Polya Urn Filter 参数  
-POLYA_URN_PARAMS = {
-    'alpha': 0.05,
-    'correction_method': 'fdr_bh'
-}
 
 # Maximum Spanning Tree 参数
 MST_PARAMS = {
@@ -180,7 +175,6 @@ FILE_TEMPLATES = {
     
     # 骨干网络文件
     'backbone_df': 'backbone_disparity_filter_{year}.graphml',
-    'backbone_pf': 'backbone_polya_urn_{year}.graphml', 
     'backbone_mst': 'backbone_mst_{year}.graphml'
 }
 

@@ -1,0 +1,388 @@
+<svg height="600" width="1500" xmlns="http://www.w3.org/2000/svg">
+<title>Your Diagram Title</title>
+<!-- Generated with SankeyMATIC: 2025/8/30 22:21:04 -->
+<rect height="600" width="1500" fill="#ffffff"></rect>
+<g transform="translate(6,18)">
+<g id="sankey_flows">
+<path id="flow84" d="M669.6091 462.63476C773.21062 462.63476 773.21062 445.57258 876.81214 445.57258" fill="none" stroke-width="59.37391" stroke="#1f77b4" opacity="0.45"><title>2016 RUS/NLD/DEU → 2020 RUS/NLD/DEU: 48</title></path>
+<path id="flow105" d="M888.81214 313.16552C992.41365 313.16552 992.41365 270.53641 1096.01517 270.53641" fill="none" stroke-width="54.42609" stroke="#ff7f0e" opacity="0.45"><title>2020 CHN/JPN/SGP → 2022 KOR/CHN/IND: 44</title></path>
+<path id="flow22" d="M12 255.72705C115.60152 255.72705 115.60152 292.31769 219.20303 292.31769" fill="none" stroke-width="53.18913" stroke="#e377c2" opacity="0.45"><title>2001 JPN/SAU/KOR → 2007 JPN/CHN/KOR: 43</title></path>
+<path id="flow40" d="M231.20303 291.69921C334.80455 291.69921 334.80455 273.25049 438.40607 273.25049" fill="none" stroke-width="51.95217" stroke="#7f7f7f" opacity="0.45"><title>2007 JPN/CHN/KOR → 2011 JPN/KOR/SGP: 42</title></path>
+<path id="flow56" d="M450.40607 431.68636C554.00758 431.68636 554.00758 457.68694 657.6091 457.68694" fill="none" stroke-width="51.95217" stroke="#bcbd22" opacity="0.45"><title>2011 RUS/NLD/FRA → 2016 RUS/NLD/DEU: 42</title></path>
+<path id="flow95" d="M888.81214 77.98563C992.41365 77.98563 992.41365 110.9163 1096.01517 110.9163" fill="none" stroke-width="49.47826" stroke="#ff7f0e" opacity="0.45"><title>2020 USA/MEX/BRA → 2022 USA/ESP/NGA: 40</title></path>
+<path id="flow48" d="M450.40607 85.74615C554.00758 85.74615 554.00758 95.66628 657.6091 95.66628" fill="none" stroke-width="48.2413" stroke="#bcbd22" opacity="0.45"><title>2011 USA/NGA/CAN → 2016 USA/CAN/ESP: 39</title></path>
+<path id="flow26" d="M231.20303 101.10247C334.80455 101.10247 334.80455 88.83854 438.40607 88.83854" fill="none" stroke-width="47.00435" stroke="#7f7f7f" opacity="0.45"><title>2007 USA/DZA/CAN → 2011 USA/NGA/CAN: 38</title></path>
+<path id="flow59" d="M450.40607 265.82876C554.00758 265.82876 554.00758 285.64455 657.6091 285.64455" fill="none" stroke-width="47.00435" stroke="#bcbd22" opacity="0.45"><title>2011 JPN/KOR/SGP → 2016 KOR/JPN/SAU: 38</title></path>
+<path id="flow101" d="M888.81214 452.37584C992.41365 452.37584 992.41365 486.54348 1096.01517 486.54348" fill="none" stroke-width="45.76739" stroke="#ff7f0e" opacity="0.45"><title>2020 RUS/NLD/DEU → 2022 RUS/NLD/GBR: 37</title></path>
+<path id="flow109" d="M1108.01517 107.82391C1211.61669 107.82391 1211.61669 66.14523 1315.2182 66.14523" fill="none" stroke-width="45.76739" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 USA/CAN/ESP: 37</title></path>
+<path id="flow119" d="M1108.01517 268.68098C1211.61669 268.68098 1211.61669 308.74686 1315.2182 308.74686" fill="none" stroke-width="45.76739" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 CHN/IND/RUS: 37</title></path>
+<path id="flow71" d="M669.6091 91.95541C773.21062 91.95541 773.21062 74.89323 876.81214 74.89323" fill="none" stroke-width="43.29348" stroke="#1f77b4" opacity="0.45"><title>2016 USA/CAN/ESP → 2020 USA/MEX/BRA: 35</title></path>
+<path id="flow44" d="M231.20303 466.21551C334.80455 466.21551 334.80455 436.63419 438.40607 436.63419" fill="none" stroke-width="42.05652" stroke="#7f7f7f" opacity="0.45"><title>2007 RUS/ITA/ESP → 2011 RUS/NLD/FRA: 34</title></path>
+<path id="flow91" d="M888.81214 208.58997C992.41365 208.58997 992.41365 222.91358 1096.01517 222.91358" fill="none" stroke-width="40.81957" stroke="#ff7f0e" opacity="0.45"><title>2020 IND/KOR/ARE → 2022 KOR/CHN/IND: 33</title></path>
+<path id="flow0" d="M12 82.44771C115.60152 82.44771 115.60152 99.24703 219.20303 99.24703" fill="none" stroke-width="38.34565" stroke="#e377c2" opacity="0.45"><title>2001 USA/CAN/NGA → 2007 USA/DZA/CAN: 31</title></path>
+<path id="flow117" d="M1108.01517 226.62445C1211.61669 226.62445 1211.61669 209.73762 1315.2182 209.73762" fill="none" stroke-width="38.34565" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 KOR/AUS/ARE: 31</title></path>
+<path id="flow81" d="M669.6091 298.63259C773.21062 298.63259 773.21062 306.36226 876.81214 306.36226" fill="none" stroke-width="35.87174" stroke="#1f77b4" opacity="0.45"><title>2016 KOR/JPN/SAU → 2020 CHN/JPN/SGP: 29</title></path>
+<path id="flow31" d="M231.20303 201.96714C334.80455 201.96714 334.80455 233.04941 438.40607 233.04941" fill="none" stroke-width="28.45" stroke="#7f7f7f" opacity="0.45"><title>2007 SAU/IND/NGA → 2011 JPN/KOR/SGP: 23</title></path>
+<path id="flow122" d="M1108.01517 495.82065C1211.61669 495.82065 1211.61669 522.28001 1315.2182 522.28001" fill="none" stroke-width="27.21304" stroke="#2ca02c" opacity="0.45"><title>2022 RUS/NLD/GBR → 2024 NLD/GBR/FRA: 22</title></path>
+<path id="flow79" d="M669.6091 267.70868C773.21062 267.70868 773.21062 223.43345 876.81214 223.43345" fill="none" stroke-width="25.97609" stroke="#1f77b4" opacity="0.45"><title>2016 KOR/JPN/SAU → 2020 IND/KOR/ARE: 21</title></path>
+<path id="flow1" d="M12 113.9901C115.60152 113.9901 115.60152 180.3204 219.20303 180.3204" fill="none" stroke-width="24.73913" stroke="#e377c2" opacity="0.45"><title>2001 USA/CAN/NGA → 2007 SAU/IND/NGA: 20</title></path>
+<path id="flow9" d="M12 497.71021C115.60152 497.71021 115.60152 479.82203 219.20303 479.82203" fill="none" stroke-width="24.73913" stroke="#e377c2" opacity="0.45"><title>2001 ITA/ESP/DZA → 2007 RUS/ITA/ESP: 20</title></path>
+<path id="flow35" d="M231.20303 389.47149C334.80455 389.47149 334.80455 403.23636 438.40607 403.23636" fill="none" stroke-width="24.73913" stroke="#7f7f7f" opacity="0.45"><title>2007 NLD/FRA/GBR → 2011 RUS/NLD/FRA: 20</title></path>
+<path id="flow12" d="M12 398.08249C115.60152 398.08249 115.60152 385.14214 219.20303 385.14214" fill="none" stroke-width="21.02826" stroke="#e377c2" opacity="0.45"><title>2001 RUS/GBR/NLD → 2007 NLD/FRA/GBR: 17</title></path>
+<path id="flow14" d="M12 419.11075C115.60152 419.11075 115.60152 456.93834 219.20303 456.93834" fill="none" stroke-width="21.02826" stroke="#e377c2" opacity="0.45"><title>2001 RUS/GBR/NLD → 2007 RUS/ITA/ESP: 17</title></path>
+<path id="flow58" d="M450.40607 231.81245C554.00758 231.81245 554.00758 190.96465 657.6091 190.96465" fill="none" stroke-width="21.02826" stroke="#bcbd22" opacity="0.45"><title>2011 JPN/KOR/SGP → 2016 IND/IRQ/NGA: 17</title></path>
+<path id="flow74" d="M669.6091 180.45052C773.21062 180.45052 773.21062 200.54976 876.81214 200.54976" fill="none" stroke-width="19.7913" stroke="#1f77b4" opacity="0.45"><title>2016 IND/IRQ/NGA → 2020 IND/KOR/ARE: 16</title></path>
+<path id="flow76" d="M669.6091 210.13748C773.21062 210.13748 773.21062 397.33128 876.81214 397.33128" fill="none" stroke-width="19.7913" stroke="#1f77b4" opacity="0.45"><title>2016 IND/IRQ/NGA → 2020 RUS/NLD/DEU: 16</title></path>
+<path id="flow89" d="M669.6091 372.28422C773.21062 372.28422 773.21062 334.19378 876.81214 334.19378" fill="none" stroke-width="19.7913" stroke="#1f77b4" opacity="0.45"><title>2016 CHN/IRN/BRA → 2020 CHN/JPN/SGP: 16</title></path>
+<path id="flow20" d="M12 220.47379C115.60152 220.47379 115.60152 202.58562 219.20303 202.58562" fill="none" stroke-width="17.31739" stroke="#e377c2" opacity="0.45"><title>2001 JPN/SAU/KOR → 2007 SAU/IND/NGA: 14</title></path>
+<path id="flow29" d="M231.20303 175.99106C334.80455 175.99106 334.80455 120.38093 438.40607 120.38093" fill="none" stroke-width="16.08043" stroke="#7f7f7f" opacity="0.45"><title>2007 SAU/IND/NGA → 2011 USA/NGA/CAN: 13</title></path>
+<path id="flow49" d="M450.40607 117.90702C554.00758 117.90702 554.00758 167.46248 657.6091 167.46248" fill="none" stroke-width="16.08043" stroke="#bcbd22" opacity="0.45"><title>2011 USA/NGA/CAN → 2016 IND/IRQ/NGA: 13</title></path>
+<path id="flow54" d="M450.40607 390.24832C554.00758 390.24832 554.00758 209.519 657.6091 209.519" fill="none" stroke-width="16.08043" stroke="#bcbd22" opacity="0.45"><title>2011 RUS/NLD/FRA → 2016 IND/IRQ/NGA: 13</title></path>
+<path id="flow102" d="M888.81214 410.31932C992.41365 410.31932 992.41365 356.55761 1096.01517 356.55761" fill="none" stroke-width="16.08043" stroke="#ff7f0e" opacity="0.45"><title>2020 RUS/NLD/DEU → 2022 ITA/IRQ/GRC: 13</title></path>
+<path id="flow99" d="M888.81214 389.29106C992.41365 389.29106 992.41365 158.53913 1096.01517 158.53913" fill="none" stroke-width="13.60652" stroke="#ff7f0e" opacity="0.45"><title>2020 RUS/NLD/DEU → 2022 USA/ESP/NGA: 11</title></path>
+<path id="flow125" d="M1108.01517 475.41087C1211.61669 475.41087 1211.61669 350.80338 1315.2182 350.80338" fill="none" stroke-width="13.60652" stroke="#2ca02c" opacity="0.45"><title>2022 RUS/NLD/GBR → 2024 CHN/IND/RUS: 11</title></path>
+<path id="flow110" d="M1108.01517 159.15761C1211.61669 159.15761 1211.61669 490.11914 1315.2182 490.11914" fill="none" stroke-width="12.36957" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 NLD/GBR/FRA: 10</title></path>
+<path id="flow103" d="M888.81214 423.92584C992.41365 423.92584 992.41365 417.22119 1096.01517 417.22119" fill="none" stroke-width="11.13261" stroke="#ff7f0e" opacity="0.45"><title>2020 RUS/NLD/DEU → 2022 SAU/EGY/PHL: 9</title></path>
+<path id="flow7" d="M12 480.39282C115.60152 480.39282 115.60152 400.6041 219.20303 400.6041" fill="none" stroke-width="9.89565" stroke="#e377c2" opacity="0.45"><title>2001 ITA/ESP/DZA → 2007 NLD/FRA/GBR: 8</title></path>
+<path id="flow17" d="M12 333.08955C115.60152 333.08955 115.60152 323.86008 219.20303 323.86008" fill="none" stroke-width="9.89565" stroke="#e377c2" opacity="0.45"><title>2001 ARE/IRN/PHL → 2007 JPN/CHN/KOR: 8</title></path>
+<path id="flow65" d="M450.40607 504.71952C554.00758 504.71952 554.00758 379.70596 657.6091 379.70596" fill="none" stroke-width="9.89565" stroke="#bcbd22" opacity="0.45"><title>2011 CHN/KAZ/IRQ → 2016 CHN/IRN/BRA: 8</title></path>
+<path id="flow77" d="M669.6091 195.294C773.21062 195.294 773.21062 283.47856 876.81214 283.47856" fill="none" stroke-width="9.89565" stroke="#1f77b4" opacity="0.45"><title>2016 IND/IRQ/NGA → 2020 CHN/JPN/SGP: 8</title></path>
+<path id="flow114" d="M1108.01517 146.78804C1211.61669 146.78804 1211.61669 280.91534 1315.2182 280.91534" fill="none" stroke-width="9.89565" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 CHN/IND/RUS: 8</title></path>
+<path id="flow41" d="M231.20303 330.66334C334.80455 330.66334 334.80455 501.62712 438.40607 501.62712" fill="none" stroke-width="8.6587" stroke="#7f7f7f" opacity="0.45"><title>2007 JPN/CHN/KOR → 2011 CHN/KAZ/IRQ: 7</title></path>
+<path id="flow104" d="M888.81214 281.62313C992.41365 281.62313 992.41365 147.40652 1096.01517 147.40652" fill="none" stroke-width="8.6587" stroke="#ff7f0e" opacity="0.45"><title>2020 CHN/JPN/SGP → 2022 USA/ESP/NGA: 7</title></path>
+<path id="flow111" d="M1108.01517 135.03695C1211.61669 135.03695 1211.61669 146.60012 1315.2182 146.60012" fill="none" stroke-width="8.6587" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 GUY/ROU/MDA: 7</title></path>
+<path id="flow3" d="M12 130.07053C115.60152 130.07053 115.60152 262.01225 219.20303 262.01225" fill="none" stroke-width="7.42174" stroke="#e377c2" opacity="0.45"><title>2001 USA/CAN/NGA → 2007 JPN/CHN/KOR: 6</title></path>
+<path id="flow38" d="M231.20303 262.01225C334.80455 262.01225 334.80455 132.13202 438.40607 132.13202" fill="none" stroke-width="7.42174" stroke="#7f7f7f" opacity="0.45"><title>2007 JPN/CHN/KOR → 2011 USA/NGA/CAN: 6</title></path>
+<path id="flow42" d="M231.20303 321.38616C334.80455 321.38616 334.80455 340.09886 438.40607 340.09886" fill="none" stroke-width="7.42174" stroke="#7f7f7f" opacity="0.45"><title>2007 JPN/CHN/KOR → 2011 FJI/COK/NRU: 6</title></path>
+<path id="flow46" d="M231.20303 490.95464C334.80455 490.95464 334.80455 513.37821 438.40607 513.37821" fill="none" stroke-width="7.42174" stroke="#7f7f7f" opacity="0.45"><title>2007 RUS/ITA/ESP → 2011 CHN/KAZ/IRQ: 6</title></path>
+<path id="flow50" d="M450.40607 129.6581C554.00758 129.6581 554.00758 258.4315 657.6091 258.4315" fill="none" stroke-width="7.42174" stroke="#bcbd22" opacity="0.45"><title>2011 USA/NGA/CAN → 2016 KOR/JPN/SAU: 6</title></path>
+<path id="flow64" d="M450.40607 513.37821C554.00758 513.37821 554.00758 487.37389 657.6091 487.37389" fill="none" stroke-width="7.42174" stroke="#bcbd22" opacity="0.45"><title>2011 CHN/KAZ/IRQ → 2016 RUS/NLD/DEU: 6</title></path>
+<path id="flow75" d="M669.6091 163.13313C773.21062 163.13313 773.21062 100.25084 876.81214 100.25084" fill="none" stroke-width="7.42174" stroke="#1f77b4" opacity="0.45"><title>2016 IND/IRQ/NGA → 2020 USA/MEX/BRA: 6</title></path>
+<path id="flow94" d="M888.81214 237.65845C992.41365 237.65845 992.41365 404.23315 1096.01517 404.23315" fill="none" stroke-width="7.42174" stroke="#ff7f0e" opacity="0.45"><title>2020 IND/KOR/ARE → 2022 SAU/EGY/PHL: 6</title></path>
+<path id="flow127" d="M1108.01517 362.12391C1211.61669 362.12391 1211.61669 501.25175 1315.2182 501.25175" fill="none" stroke-width="7.42174" stroke="#2ca02c" opacity="0.45"><title>2022 ITA/IRQ/GRC → 2024 NLD/GBR/FRA: 6</title></path>
+<path id="flow5" d="M12 467.40477C115.60152 467.40477 115.60152 130.17095 219.20303 130.17095" fill="none" stroke-width="6.18478" stroke="#e377c2" opacity="0.45"><title>2001 ITA/ESP/DZA → 2007 USA/DZA/CAN: 5</title></path>
+<path id="flow16" d="M12 325.04934C115.60152 325.04934 115.60152 214.33671 219.20303 214.33671" fill="none" stroke-width="6.18478" stroke="#e377c2" opacity="0.45"><title>2001 ARE/IRN/PHL → 2007 SAU/IND/NGA: 5</title></path>
+<path id="flow30" d="M231.20303 219.28453C334.80455 219.28453 334.80455 386.53745 438.40607 386.53745" fill="none" stroke-width="6.18478" stroke="#7f7f7f" opacity="0.45"><title>2007 SAU/IND/NGA → 2011 RUS/NLD/FRA: 5</title></path>
+<path id="flow34" d="M231.20303 372.77258C334.80455 372.77258 334.80455 138.93528 438.40607 138.93528" fill="none" stroke-width="6.18478" stroke="#7f7f7f" opacity="0.45"><title>2007 NLD/FRA/GBR → 2011 USA/NGA/CAN: 5</title></path>
+<path id="flow52" d="M450.40607 136.46136C554.00758 136.46136 554.00758 360.53313 657.6091 360.53313" fill="none" stroke-width="6.18478" stroke="#bcbd22" opacity="0.45"><title>2011 USA/NGA/CAN → 2016 CHN/IRN/BRA: 5</title></path>
+<path id="flow60" d="M450.40607 298.6081C554.00758 298.6081 554.00758 428.61846 657.6091 428.61846" fill="none" stroke-width="6.18478" stroke="#bcbd22" opacity="0.45"><title>2011 JPN/KOR/SGP → 2016 RUS/NLD/DEU: 5</title></path>
+<path id="flow61" d="M450.40607 292.42332C554.00758 292.42332 554.00758 366.71791 657.6091 366.71791" fill="none" stroke-width="6.18478" stroke="#bcbd22" opacity="0.45"><title>2011 JPN/KOR/SGP → 2016 CHN/IRN/BRA: 5</title></path>
+<path id="flow100" d="M888.81214 399.18671C992.41365 399.18671 992.41365 300.84185 1096.01517 300.84185" fill="none" stroke-width="6.18478" stroke="#ff7f0e" opacity="0.45"><title>2020 RUS/NLD/DEU → 2022 KOR/CHN/IND: 5</title></path>
+<path id="flow115" d="M1108.01517 204.35924C1211.61669 204.35924 1211.61669 92.12131 1315.2182 92.12131" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 USA/CAN/ESP: 5</title></path>
+<path id="flow118" d="M1108.01517 299.60489C1211.61669 299.60489 1211.61669 436.25881 1315.2182 436.25881" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 SAU/EGY/ISR: 5</title></path>
+<path id="flow121" d="M1108.01517 460.56739C1211.61669 460.56739 1211.61669 104.49088 1315.2182 104.49088" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 RUS/NLD/GBR → 2024 USA/CAN/ESP: 5</title></path>
+<path id="flow128" d="M1108.01517 345.425C1211.61669 345.425 1211.61669 232.00284 1315.2182 232.00284" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 ITA/IRQ/GRC → 2024 KOR/AUS/ARE: 5</title></path>
+<path id="flow130" d="M1108.01517 351.60978C1211.61669 351.60978 1211.61669 334.72295 1315.2182 334.72295" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 ITA/IRQ/GRC → 2024 CHN/IND/RUS: 5</title></path>
+<path id="flow134" d="M1108.01517 415.98424C1211.61669 415.98424 1211.61669 446.15447 1315.2182 446.15447" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 SAU/EGY/PHL → 2024 SAU/EGY/ISR: 5</title></path>
+<path id="flow135" d="M1108.01517 409.79945C1211.61669 409.79945 1211.61669 340.90773 1315.2182 340.90773" fill="none" stroke-width="6.18478" stroke="#2ca02c" opacity="0.45"><title>2022 SAU/EGY/PHL → 2024 CHN/IND/RUS: 5</title></path>
+<path id="flow10" d="M12 377.67271C115.60152 377.67271 115.60152 124.60464 219.20303 124.60464" fill="none" stroke-width="4.94783" stroke="#e377c2" opacity="0.45"><title>2001 RUS/GBR/NLD → 2007 USA/DZA/CAN: 4</title></path>
+<path id="flow11" d="M12 382.62053C115.60152 382.62053 115.60152 219.90301 219.20303 219.90301" fill="none" stroke-width="4.94783" stroke="#e377c2" opacity="0.45"><title>2001 RUS/GBR/NLD → 2007 SAU/IND/NGA: 4</title></path>
+<path id="flow27" d="M231.20303 127.07856C334.80455 127.07856 334.80455 380.97115 438.40607 380.97115" fill="none" stroke-width="4.94783" stroke="#7f7f7f" opacity="0.45"><title>2007 USA/DZA/CAN → 2011 RUS/NLD/FRA: 4</title></path>
+<path id="flow51" d="M450.40607 142.02767C554.00758 142.02767 554.00758 423.05215 657.6091 423.05215" fill="none" stroke-width="4.94783" stroke="#bcbd22" opacity="0.45"><title>2011 USA/NGA/CAN → 2016 RUS/NLD/DEU: 4</title></path>
+<path id="flow63" d="M450.40607 497.29778C554.00758 497.29778 554.00758 320.27933 657.6091 320.27933" fill="none" stroke-width="4.94783" stroke="#bcbd22" opacity="0.45"><title>2011 CHN/KAZ/IRQ → 2016 KOR/JPN/SAU: 4</title></path>
+<path id="flow67" d="M450.40607 340.09886C554.00758 340.09886 554.00758 311.62063 657.6091 311.62063" fill="none" stroke-width="4.94783" stroke="#bcbd22" opacity="0.45"><title>2011 FJI/COK/NRU → 2016 KOR/JPN/SAU: 4</title></path>
+<path id="flow69" d="M450.40607 181.66299C554.00758 181.66299 554.00758 177.97661 657.6091 177.97661" fill="none" stroke-width="4.94783" stroke="#bcbd22" opacity="0.45"><title>2011 SEN/BEN/MLI → 2016 IND/IRQ/NGA: 4</title></path>
+<path id="flow70" d="M669.6091 116.07607C773.21062 116.07607 773.21062 188.18019 876.81214 188.18019" fill="none" stroke-width="4.94783" stroke="#1f77b4" opacity="0.45"><title>2016 USA/CAN/ESP → 2020 IND/KOR/ARE: 4</title></path>
+<path id="flow72" d="M669.6091 122.26085C773.21062 122.26085 773.21062 384.96171 876.81214 384.96171" fill="none" stroke-width="4.94783" stroke="#1f77b4" opacity="0.45"><title>2016 USA/CAN/ESP → 2020 RUS/NLD/DEU: 4</title></path>
+<path id="flow80" d="M669.6091 319.04237C773.21062 319.04237 773.21062 409.70084 876.81214 409.70084" fill="none" stroke-width="4.94783" stroke="#1f77b4" opacity="0.45"><title>2016 KOR/JPN/SAU → 2020 RUS/NLD/DEU: 4</title></path>
+<path id="flow83" d="M669.6091 423.05215C773.21062 423.05215 773.21062 108.90954 876.81214 108.90954" fill="none" stroke-width="4.94783" stroke="#1f77b4" opacity="0.45"><title>2016 RUS/NLD/DEU → 2020 USA/MEX/BRA: 4</title></path>
+<path id="flow93" d="M888.81214 231.47367C992.41365 231.47367 992.41365 346.04348 1096.01517 346.04348" fill="none" stroke-width="4.94783" stroke="#ff7f0e" opacity="0.45"><title>2020 IND/KOR/ARE → 2022 ITA/IRQ/GRC: 4</title></path>
+<path id="flow98" d="M888.81214 107.67258C992.41365 107.67258 992.41365 341.09565 1096.01517 341.09565" fill="none" stroke-width="4.94783" stroke="#ff7f0e" opacity="0.45"><title>2020 USA/MEX/BRA → 2022 ITA/IRQ/GRC: 4</title></path>
+<path id="flow120" d="M1108.01517 294.03858C1211.61669 294.03858 1211.61669 394.76805 1315.2182 394.76805" fill="none" stroke-width="4.94783" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 FJI/COK/WLF: 4</title></path>
+<path id="flow8" d="M12 473.58955C115.60152 473.58955 115.60152 333.13725 219.20303 333.13725" fill="none" stroke-width="3.71087" stroke="#e377c2" opacity="0.45"><title>2001 ITA/ESP/DZA → 2007 JPN/CHN/KOR: 3</title></path>
+<path id="flow28" d="M231.20303 131.4079C334.80455 131.4079 334.80455 494.20539 438.40607 494.20539" fill="none" stroke-width="3.71087" stroke="#7f7f7f" opacity="0.45"><title>2007 USA/DZA/CAN → 2011 CHN/KAZ/IRQ: 3</title></path>
+<path id="flow33" d="M231.20303 185.88671C334.80455 185.88671 334.80455 181.04452 438.40607 181.04452" fill="none" stroke-width="3.71087" stroke="#7f7f7f" opacity="0.45"><title>2007 SAU/IND/NGA → 2011 SEN/BEN/MLI: 3</title></path>
+<path id="flow37" d="M231.20303 403.69649C334.80455 403.69649 334.80455 507.81191 438.40607 507.81191" fill="none" stroke-width="3.71087" stroke="#7f7f7f" opacity="0.45"><title>2007 NLD/FRA/GBR → 2011 CHN/KAZ/IRQ: 3</title></path>
+<path id="flow53" d="M450.40607 380.35267C554.00758 380.35267 554.00758 122.87933 657.6091 122.87933" fill="none" stroke-width="3.71087" stroke="#bcbd22" opacity="0.45"><title>2011 RUS/NLD/FRA → 2016 USA/CAN/ESP: 3</title></path>
+<path id="flow55" d="M450.40607 400.14397C554.00758 400.14397 554.00758 315.94998 657.6091 315.94998" fill="none" stroke-width="3.71087" stroke="#bcbd22" opacity="0.45"><title>2011 RUS/NLD/FRA → 2016 KOR/JPN/SAU: 3</title></path>
+<path id="flow57" d="M450.40607 403.85484C554.00758 403.85484 554.00758 372.9027 657.6091 372.9027" fill="none" stroke-width="3.71087" stroke="#bcbd22" opacity="0.45"><title>2011 RUS/NLD/FRA → 2016 CHN/IRN/BRA: 3</title></path>
+<path id="flow78" d="M669.6091 168.69944C773.21062 168.69944 773.21062 147.92639 876.81214 147.92639" fill="none" stroke-width="3.71087" stroke="#1f77b4" opacity="0.45"><title>2016 IND/IRQ/NGA → 2020 SEN/MLI/NER: 3</title></path>
+<path id="flow82" d="M669.6091 427.3815C773.21062 427.3815 773.21062 240.75084 876.81214 240.75084" fill="none" stroke-width="3.71087" stroke="#1f77b4" opacity="0.45"><title>2016 RUS/NLD/DEU → 2020 IND/KOR/ARE: 3</title></path>
+<path id="flow85" d="M669.6091 431.09237C773.21062 431.09237 773.21062 345.94486 876.81214 345.94486" fill="none" stroke-width="3.71087" stroke="#1f77b4" opacity="0.45"><title>2016 RUS/NLD/DEU → 2020 CHN/JPN/SGP: 3</title></path>
+<path id="flow88" d="M669.6091 384.03531C773.21062 384.03531 773.21062 414.03019 876.81214 414.03019" fill="none" stroke-width="3.71087" stroke="#1f77b4" opacity="0.45"><title>2016 CHN/IRN/BRA → 2020 RUS/NLD/DEU: 3</title></path>
+<path id="flow90" d="M888.81214 186.32476C992.41365 186.32476 992.41365 141.22174 1096.01517 141.22174" fill="none" stroke-width="3.71087" stroke="#ff7f0e" opacity="0.45"><title>2020 IND/KOR/ARE → 2022 USA/ESP/NGA: 3</title></path>
+<path id="flow106" d="M888.81214 345.94486C992.41365 345.94486 992.41365 461.80435 1096.01517 461.80435" fill="none" stroke-width="3.71087" stroke="#ff7f0e" opacity="0.45"><title>2020 CHN/JPN/SGP → 2022 RUS/NLD/GBR: 3</title></path>
+<path id="flow107" d="M888.81214 342.23399C992.41365 342.23399 992.41365 409.79945 1096.01517 409.79945" fill="none" stroke-width="3.71087" stroke="#ff7f0e" opacity="0.45"><title>2020 CHN/JPN/SGP → 2022 SAU/EGY/PHL: 3</title></path>
+<path id="flow108" d="M888.81214 147.92639C992.41365 147.92639 992.41365 137.51087 1096.01517 137.51087" fill="none" stroke-width="3.71087" stroke="#ff7f0e" opacity="0.45"><title>2020 SEN/MLI/NER → 2022 USA/ESP/NGA: 3</title></path>
+<path id="flow126" d="M1108.01517 340.47717C1211.61669 340.47717 1211.61669 97.06914 1315.2182 97.06914" fill="none" stroke-width="3.71087" stroke="#2ca02c" opacity="0.45"><title>2022 ITA/IRQ/GRC → 2024 USA/CAN/ESP: 3</title></path>
+<path id="flow129" d="M1108.01517 356.55761C1211.61669 356.55761 1211.61669 441.20664 1315.2182 441.20664" fill="none" stroke-width="3.71087" stroke="#2ca02c" opacity="0.45"><title>2022 ITA/IRQ/GRC → 2024 SAU/EGY/ISR: 3</title></path>
+<path id="flow132" d="M1108.01517 420.93206C1211.61669 420.93206 1211.61669 506.81805 1315.2182 506.81805" fill="none" stroke-width="3.71087" stroke="#2ca02c" opacity="0.45"><title>2022 SAU/EGY/PHL → 2024 NLD/GBR/FRA: 3</title></path>
+<path id="flow133" d="M1108.01517 404.85163C1211.61669 404.85163 1211.61669 236.95066 1315.2182 236.95066" fill="none" stroke-width="3.71087" stroke="#2ca02c" opacity="0.45"><title>2022 SAU/EGY/PHL → 2024 KOR/AUS/ARE: 3</title></path>
+<path id="flow2" d="M12 135.01836C115.60152 135.01836 115.60152 370.91714 219.20303 370.91714" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 USA/CAN/NGA → 2007 NLD/FRA/GBR: 2</title></path>
+<path id="flow4" d="M12 137.49227C115.60152 137.49227 115.60152 441.47638 219.20303 441.47638" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 USA/CAN/NGA → 2007 RUS/ITA/ESP: 2</title></path>
+<path id="flow13" d="M12 386.3314C115.60152 386.3314 115.60152 330.04486 219.20303 330.04486" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 RUS/GBR/NLD → 2007 JPN/CHN/KOR: 2</title></path>
+<path id="flow18" d="M12 339.27434C115.60152 339.27434 115.60152 445.18725 219.20303 445.18725" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 ARE/IRN/PHL → 2007 RUS/ITA/ESP: 2</title></path>
+<path id="flow19" d="M12 210.57814C115.60152 210.57814 115.60152 119.65682 219.20303 119.65682" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 JPN/SAU/KOR → 2007 USA/DZA/CAN: 2</title></path>
+<path id="flow21" d="M12 283.55858C115.60152 283.55858 115.60152 373.39106 219.20303 373.39106" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 JPN/SAU/KOR → 2007 NLD/FRA/GBR: 2</title></path>
+<path id="flow24" d="M12 27.35042C115.60152 27.35042 115.60152 78.83725 219.20303 78.83725" fill="none" stroke-width="2.47391" stroke="#e377c2" opacity="0.45"><title>2001 CUB/BLZ → 2007 USA/DZA/CAN: 2</title></path>
+<path id="flow43" d="M231.20303 441.47638C334.80455 441.47638 334.80455 143.26462 438.40607 143.26462" fill="none" stroke-width="2.47391" stroke="#7f7f7f" opacity="0.45"><title>2007 RUS/ITA/ESP → 2011 USA/NGA/CAN: 2</title></path>
+<path id="flow62" d="M450.40607 493.58691C554.00758 493.58691 554.00758 218.79618 657.6091 218.79618" fill="none" stroke-width="2.47391" stroke="#bcbd22" opacity="0.45"><title>2011 CHN/KAZ/IRQ → 2016 IND/IRQ/NGA: 2</title></path>
+<path id="flow86" d="M669.6091 361.15161C773.21062 361.15161 773.21062 237.65845 876.81214 237.65845" fill="none" stroke-width="2.47391" stroke="#1f77b4" opacity="0.45"><title>2016 CHN/IRN/BRA → 2020 IND/KOR/ARE: 2</title></path>
+<path id="flow87" d="M669.6091 358.6777C773.21062 358.6777 773.21062 105.19867 876.81214 105.19867" fill="none" stroke-width="2.47391" stroke="#1f77b4" opacity="0.45"><title>2016 CHN/IRN/BRA → 2020 USA/MEX/BRA: 2</title></path>
+<path id="flow96" d="M888.81214 103.96171C992.41365 103.96171 992.41365 201.26685 1096.01517 201.26685" fill="none" stroke-width="2.47391" stroke="#ff7f0e" opacity="0.45"><title>2020 USA/MEX/BRA → 2022 KOR/CHN/IND: 2</title></path>
+<path id="flow112" d="M1108.01517 140.60326C1211.61669 140.60326 1211.61669 189.32784 1315.2182 189.32784" fill="none" stroke-width="2.47391" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 KOR/AUS/ARE: 2</title></path>
+<path id="flow123" d="M1108.01517 464.89674C1211.61669 464.89674 1211.61669 152.16642 1315.2182 152.16642" fill="none" stroke-width="2.47391" stroke="#2ca02c" opacity="0.45"><title>2022 RUS/NLD/GBR → 2024 GUY/ROU/MDA: 2</title></path>
+<path id="flow124" d="M1108.01517 467.37065C1211.61669 467.37065 1211.61669 240.04305 1315.2182 240.04305" fill="none" stroke-width="2.47391" stroke="#2ca02c" opacity="0.45"><title>2022 RUS/NLD/GBR → 2024 KOR/AUS/ARE: 2</title></path>
+<path id="flow131" d="M1108.01517 401.75924C1211.61669 401.75924 1211.61669 100.16153 1315.2182 100.16153" fill="none" stroke-width="2.47391" stroke="#2ca02c" opacity="0.45"><title>2022 SAU/EGY/PHL → 2024 USA/CAN/ESP: 2</title></path>
+<path id="flow6" d="M12 471.11564C115.60152 471.11564 115.60152 222.9954 219.20303 222.9954" fill="none" stroke-width="1.23696" stroke="#e377c2" opacity="0.45"><title>2001 ITA/ESP/DZA → 2007 SAU/IND/NGA: 1</title></path>
+<path id="flow15" d="M12 321.33847C115.60152 321.33847 115.60152 121.51225 219.20303 121.51225" fill="none" stroke-width="1.23696" stroke="#e377c2" opacity="0.45"><title>2001 ARE/IRN/PHL → 2007 USA/DZA/CAN: 1</title></path>
+<path id="flow23" d="M12 285.41401C115.60152 285.41401 115.60152 443.33182 219.20303 443.33182" fill="none" stroke-width="1.23696" stroke="#e377c2" opacity="0.45"><title>2001 JPN/SAU/KOR → 2007 RUS/ITA/ESP: 1</title></path>
+<path id="flow25" d="M12 174.03521C115.60152 174.03521 115.60152 193.30845 219.20303 193.30845" fill="none" stroke-width="1.23696" stroke="#e377c2" opacity="0.45"><title>2001 RWA/BVT → 2007 SAU/IND/NGA: 1</title></path>
+<path id="flow32" d="M231.20303 222.9954C334.80455 222.9954 334.80455 496.6793 438.40607 496.6793" fill="none" stroke-width="1.23696" stroke="#7f7f7f" opacity="0.45"><title>2007 SAU/IND/NGA → 2011 CHN/KAZ/IRQ: 1</title></path>
+<path id="flow36" d="M231.20303 376.48345C334.80455 376.48345 334.80455 299.84506 438.40607 299.84506" fill="none" stroke-width="1.23696" stroke="#7f7f7f" opacity="0.45"><title>2007 NLD/FRA/GBR → 2011 JPN/KOR/SGP: 1</title></path>
+<path id="flow39" d="M231.20303 325.71551C334.80455 325.71551 334.80455 390.24832 438.40607 390.24832" fill="none" stroke-width="1.23696" stroke="#7f7f7f" opacity="0.45"><title>2007 JPN/CHN/KOR → 2011 RUS/NLD/FRA: 1</title></path>
+<path id="flow45" d="M231.20303 444.56877C334.80455 444.56877 334.80455 301.08202 438.40607 301.08202" fill="none" stroke-width="1.23696" stroke="#7f7f7f" opacity="0.45"><title>2007 RUS/ITA/ESP → 2011 JPN/KOR/SGP: 1</title></path>
+<path id="flow47" d="M231.20303 443.33182C334.80455 443.33182 334.80455 183.51843 438.40607 183.51843" fill="none" stroke-width="1.23696" stroke="#7f7f7f" opacity="0.45"><title>2007 RUS/ITA/ESP → 2011 SEN/BEN/MLI: 1</title></path>
+<path id="flow66" d="M450.40607 337.00647C554.00758 337.00647 554.00758 120.40541 657.6091 120.40541" fill="none" stroke-width="1.23696" stroke="#bcbd22" opacity="0.45"><title>2011 FJI/COK/NRU → 2016 USA/CAN/ESP: 1</title></path>
+<path id="flow68" d="M450.40607 343.19126C554.00758 343.19126 554.00758 370.42878 657.6091 370.42878" fill="none" stroke-width="1.23696" stroke="#bcbd22" opacity="0.45"><title>2011 FJI/COK/NRU → 2016 CHN/IRN/BRA: 1</title></path>
+<path id="flow73" d="M669.6091 119.16846C773.21062 119.16846 773.21062 277.91226 876.81214 277.91226" fill="none" stroke-width="1.23696" stroke="#1f77b4" opacity="0.45"><title>2016 USA/CAN/ESP → 2020 CHN/JPN/SGP: 1</title></path>
+<path id="flow92" d="M888.81214 241.9878C992.41365 241.9878 992.41365 459.33043 1096.01517 459.33043" fill="none" stroke-width="1.23696" stroke="#ff7f0e" opacity="0.45"><title>2020 IND/KOR/ARE → 2022 RUS/NLD/GBR: 1</title></path>
+<path id="flow97" d="M888.81214 110.76497C992.41365 110.76497 992.41365 458.09348 1096.01517 458.09348" fill="none" stroke-width="1.23696" stroke="#ff7f0e" opacity="0.45"><title>2020 USA/MEX/BRA → 2022 RUS/NLD/GBR: 1</title></path>
+<path id="flow113" d="M1108.01517 152.35435C1211.61669 152.35435 1211.61669 432.54795 1315.2182 432.54795" fill="none" stroke-width="1.23696" stroke="#2ca02c" opacity="0.45"><title>2022 USA/ESP/NGA → 2024 SAU/EGY/ISR: 1</title></path>
+<path id="flow116" d="M1108.01517 303.31576C1211.61669 303.31576 1211.61669 496.9224 1315.2182 496.9224" fill="none" stroke-width="1.23696" stroke="#2ca02c" opacity="0.45"><title>2022 KOR/CHN/IND → 2024 NLD/GBR/FRA: 1</title></path>
+</g>
+<g id="sankey_nodes">
+<g class="node">
+<rect id="r0" class="for_r0" x="0" y="63.27488" height="75.45435" width="12" fill="#e377c2" fill-opacity="1"><title>2001 USA/CAN/NGA:
+61</title></rect>
+</g>
+<g class="node">
+<rect id="r1" class="for_r1" x="219.20303" y="77.6003" height="55.66304" width="12" fill="#7f7f7f" fill-opacity="1"><title>2007 USA/DZA/CAN:
+45</title></rect>
+</g>
+<g class="node">
+<rect id="r2" class="for_r2" x="219.20303" y="167.95084" height="55.66304" width="12" fill="#7f7f7f" fill-opacity="1"><title>2007 SAU/IND/NGA:
+45</title></rect>
+</g>
+<g class="node">
+<rect id="r3" class="for_r3" x="219.20303" y="369.68019" height="35.87174" width="12" fill="#7f7f7f" fill-opacity="1"><title>2007 NLD/FRA/GBR:
+29</title></rect>
+</g>
+<g class="node">
+<rect id="r4" class="for_r4" x="219.20303" y="258.30138" height="76.6913" width="12" fill="#7f7f7f" fill-opacity="1"><title>2007 JPN/CHN/KOR:
+62</title></rect>
+</g>
+<g class="node">
+<rect id="r5" class="for_r5" x="219.20303" y="440.23943" height="54.42609" width="12" fill="#7f7f7f" fill-opacity="1"><title>2007 RUS/ITA/ESP:
+44</title></rect>
+</g>
+<g class="node">
+<rect id="r6" class="for_r6" x="0" y="464.31238" height="45.76739" width="12" fill="#e377c2" fill-opacity="1"><title>2001 ITA/ESP/DZA:
+37</title></rect>
+</g>
+<g class="node">
+<rect id="r7" class="for_r7" x="0" y="375.19879" height="54.42609" width="12" fill="#e377c2" fill-opacity="1"><title>2001 RUS/GBR/NLD:
+44</title></rect>
+</g>
+<g class="node">
+<rect id="r8" class="for_r8" x="0" y="320.71999" height="19.7913" width="12" fill="#e377c2" fill-opacity="1"><title>2001 ARE/IRN/PHL:
+16</title></rect>
+</g>
+<g class="node">
+<rect id="r9" class="for_r9" x="0" y="209.34119" height="76.6913" width="12" fill="#e377c2" fill-opacity="1"><title>2001 JPN/SAU/KOR:
+62</title></rect>
+</g>
+<g class="node">
+<rect id="r10" class="for_r10" x="0" y="26.11347" height="2.47391" width="12" fill="#e377c2" fill-opacity="1"><title>2001 CUB/BLZ:
+2</title></rect>
+</g>
+<g class="node">
+<rect id="r11" class="for_r11" x="0" y="173.41673" height="1.23696" width="12" fill="#e377c2" fill-opacity="1"><title>2001 RWA/BVT:
+1</title></rect>
+</g>
+<g class="node">
+<rect id="r12" class="for_r12" x="438.40607" y="61.62549" height="82.87609" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 USA/NGA/CAN:
+67</title></rect>
+</g>
+<g class="node">
+<rect id="r13" class="for_r13" x="438.40607" y="378.49723" height="79.16522" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 RUS/NLD/FRA:
+64</title></rect>
+</g>
+<g class="node">
+<rect id="r14" class="for_r14" x="438.40607" y="492.34995" height="24.73913" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 CHN/KAZ/IRQ:
+20</title></rect>
+</g>
+<g class="node">
+<rect id="r15" class="for_r15" x="438.40607" y="218.82441" height="82.87609" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 JPN/KOR/SGP:
+67</title></rect>
+</g>
+<g class="node">
+<rect id="r16" class="for_r16" x="438.40607" y="179.18908" height="4.94783" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 SEN/BEN/MLI:
+4</title></rect>
+</g>
+<g class="node">
+<rect id="r17" class="for_r17" x="438.40607" y="336.38799" height="7.42174" width="12" fill="#bcbd22" fill-opacity="1"><title>2011 FJI/COK/NRU:
+6</title></rect>
+</g>
+<g class="node">
+<rect id="r18" class="for_r18" x="657.6091" y="70.30868" height="54.42609" width="12" fill="#17becf" fill-opacity="1"><title>2016 USA/CAN/ESP:
+44</title></rect>
+</g>
+<g class="node">
+<rect id="r19" class="for_r19" x="657.6091" y="159.42226" height="60.61087" width="12" fill="#17becf" fill-opacity="1"><title>2016 IND/IRQ/NGA:
+49</title></rect>
+</g>
+<g class="node">
+<rect id="r20" class="for_r20" x="657.6091" y="254.72063" height="68.03261" width="12" fill="#17becf" fill-opacity="1"><title>2016 KOR/JPN/SAU:
+55</title></rect>
+</g>
+<g class="node">
+<rect id="r21" class="for_r21" x="657.6091" y="420.57824" height="71.74348" width="12" fill="#17becf" fill-opacity="1"><title>2016 RUS/NLD/DEU:
+58</title></rect>
+</g>
+<g class="node">
+<rect id="r22" class="for_r22" x="657.6091" y="357.44074" height="28.45" width="12" fill="#17becf" fill-opacity="1"><title>2016 CHN/IRN/BRA:
+23</title></rect>
+</g>
+<g class="node">
+<rect id="r23" class="for_r23" x="876.81214" y="184.46932" height="58.13696" width="12" fill="#1f77b4" fill-opacity="1"><title>2020 IND/KOR/ARE:
+47</title></rect>
+</g>
+<g class="node">
+<rect id="r24" class="for_r24" x="876.81214" y="53.24649" height="58.13696" width="12" fill="#1f77b4" fill-opacity="1"><title>2020 USA/MEX/BRA:
+47</title></rect>
+</g>
+<g class="node">
+<rect id="r25" class="for_r25" x="876.81214" y="382.4878" height="92.77174" width="12" fill="#1f77b4" fill-opacity="1"><title>2020 RUS/NLD/DEU:
+75</title></rect>
+</g>
+<g class="node">
+<rect id="r26" class="for_r26" x="876.81214" y="277.29378" height="70.50652" width="12" fill="#1f77b4" fill-opacity="1"><title>2020 CHN/JPN/SGP:
+57</title></rect>
+</g>
+<g class="node">
+<rect id="r27" class="for_r27" x="876.81214" y="146.07095" height="3.71087" width="12" fill="#1f77b4" fill-opacity="1"><title>2020 SEN/MLI/NER:
+3</title></rect>
+</g>
+<g class="node">
+<rect id="r28" class="for_r28" x="1096.01517" y="84.94022" height="80.40217" width="12" fill="#ff7f0e" fill-opacity="1"><title>2022 USA/ESP/NGA:
+65</title></rect>
+</g>
+<g class="node">
+<rect id="r29" class="for_r29" x="1096.01517" y="200.02989" height="103.90435" width="12" fill="#ff7f0e" fill-opacity="1"><title>2022 KOR/CHN/IND:
+84</title></rect>
+</g>
+<g class="node">
+<rect id="r30" class="for_r30" x="1096.01517" y="457.475" height="51.95217" width="12" fill="#ff7f0e" fill-opacity="1"><title>2022 RUS/NLD/GBR:
+42</title></rect>
+</g>
+<g class="node">
+<rect id="r31" class="for_r31" x="1096.01517" y="338.62174" height="27.21304" width="12" fill="#ff7f0e" fill-opacity="1"><title>2022 ITA/IRQ/GRC:
+22</title></rect>
+</g>
+<g class="node">
+<rect id="r32" class="for_r32" x="1096.01517" y="400.52228" height="22.26522" width="12" fill="#ff7f0e" fill-opacity="1"><title>2022 SAU/EGY/PHL:
+18</title></rect>
+</g>
+<g class="node">
+<rect id="r33" class="for_r33" x="1315.2182" y="43.26153" height="64.32174" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 USA/CAN/ESP:
+52</title></rect>
+</g>
+<g class="node">
+<rect id="r34" class="for_r34" x="1315.2182" y="483.93436" height="51.95217" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 NLD/GBR/FRA:
+42</title></rect>
+</g>
+<g class="node">
+<rect id="r35" class="for_r35" x="1315.2182" y="142.27077" height="11.13261" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 GUY/ROU/MDA:
+9</title></rect>
+</g>
+<g class="node">
+<rect id="r36" class="for_r36" x="1315.2182" y="188.09088" height="53.18913" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 KOR/AUS/ARE:
+43</title></rect>
+</g>
+<g class="node">
+<rect id="r37" class="for_r37" x="1315.2182" y="431.92947" height="17.31739" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 SAU/EGY/ISR:
+14</title></rect>
+</g>
+<g class="node">
+<rect id="r38" class="for_r38" x="1315.2182" y="275.96751" height="81.63913" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 CHN/IND/RUS:
+66</title></rect>
+</g>
+<g class="node">
+<rect id="r39" class="for_r39" x="1315.2182" y="392.29414" height="4.94783" width="12" fill="#2ca02c" fill-opacity="1"><title>2024 FJI/COK/WLF:
+4</title></rect>
+</g>
+</g>
+<g id="sankey_labels" font-family="sans-serif" font-size="16px" fill="#000000">
+<rect id="label0_bg" class="for_r0" x="13.62656" y="87.56875" width="159.86594" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label0" class="for_r0" text-anchor="start" x="18.30492" y="101.00205" font-weight="400" font-size="12.96px" dy="6.29844">2001 USA/CAN/NGA: <tspan font-weight="400" font-size="19.04px">61</tspan></text>
+<rect id="label1_bg" class="for_r1" x="232.82969" y="91.99062" width="157.69406" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label1" class="for_r1" text-anchor="start" x="237.50796" y="105.43182" font-weight="400" font-size="12.96px" dy="6.29844">2007 USA/DZA/CAN: <tspan font-weight="400" font-size="19.04px">45</tspan></text>
+<rect id="label2_bg" class="for_r2" x="232.82969" y="182.35" width="154.81906" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label2" class="for_r2" text-anchor="start" x="237.50796" y="195.78236" font-weight="400" font-size="12.96px" dy="6.29844">2007 SAU/IND/NGA: <tspan font-weight="400" font-size="19.04px">45</tspan></text>
+<rect id="label3_bg" class="for_r3" x="232.82969" y="374.17813" width="157.69406" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label3" class="for_r3" text-anchor="start" x="237.50796" y="387.61606" font-weight="400" font-size="12.96px" dy="6.29844">2007 NLD/FRA/GBR: <tspan font-weight="400" font-size="19.04px">29</tspan></text>
+<rect id="label4_bg" class="for_r4" x="232.82969" y="283.20938" width="158.41281" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label4" class="for_r4" text-anchor="start" x="237.50796" y="296.64703" font-weight="400" font-size="12.96px" dy="6.29844">2007 JPN/CHN/KOR: <tspan font-weight="400" font-size="19.04px">62</tspan></text>
+<rect id="label5_bg" class="for_r5" x="232.82969" y="454.02188" width="151.22531" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label5" class="for_r5" text-anchor="start" x="237.50796" y="467.45247" font-weight="400" font-size="12.96px" dy="6.29844">2007 RUS/ITA/ESP: <tspan font-weight="400" font-size="19.04px">44</tspan></text>
+<rect id="label6_bg" class="for_r6" x="13.62656" y="473.75625" width="149.78781" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label6" class="for_r6" text-anchor="start" x="18.30492" y="487.19608" font-weight="400" font-size="12.96px" dy="6.29844">2001 ITA/ESP/DZA: <tspan font-weight="400" font-size="19.04px">37</tspan></text>
+<rect id="label7_bg" class="for_r7" x="13.62656" y="388.975" width="159.14719" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label7" class="for_r7" text-anchor="start" x="18.30492" y="402.41184" font-weight="400" font-size="12.96px" dy="6.29844">2001 RUS/GBR/NLD: <tspan font-weight="400" font-size="19.04px">44</tspan></text>
+<rect id="label8_bg" class="for_r8" x="13.62656" y="317.17813" width="151.94406" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label8" class="for_r8" text-anchor="start" x="18.30492" y="330.61564" font-weight="400" font-size="12.96px" dy="6.29844">2001 ARE/IRN/PHL: <tspan font-weight="400" font-size="19.04px">16</tspan></text>
+<rect id="label9_bg" class="for_r9" x="13.62656" y="234.25625" width="156.99094" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label9" class="for_r9" text-anchor="start" x="18.30492" y="247.68684" font-weight="400" font-size="12.96px" dy="6.29844">2001 JPN/SAU/KOR: <tspan font-weight="400" font-size="19.04px">62</tspan></text>
+<rect id="label10_bg" class="for_r10" x="13.62656" y="13.9125" width="114.70969" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label10" class="for_r10" text-anchor="start" x="18.30492" y="27.35042" font-weight="400" font-size="12.96px" dy="6.29844">2001 CUB/BLZ: <tspan font-weight="400" font-size="19.04px">2</tspan></text>
+<rect id="label11_bg" class="for_r11" x="13.62656" y="160.6" width="119.02219" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label11" class="for_r11" text-anchor="start" x="18.30492" y="174.03521" font-weight="400" font-size="12.96px" dy="6.29844">2001 RWA/BVT: <tspan font-weight="400" font-size="19.04px">1</tspan></text>
+<rect id="label12_bg" class="for_r12" x="452.03281" y="89.63125" width="159.86594" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label12" class="for_r12" text-anchor="start" x="456.71099" y="103.06354" font-weight="400" font-size="12.96px" dy="6.29844">2011 USA/NGA/CAN: <tspan font-weight="400" font-size="19.04px">67</tspan></text>
+<rect id="label13_bg" class="for_r13" x="452.03281" y="404.64688" width="156.97531" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label13" class="for_r13" text-anchor="start" x="456.71099" y="418.07984" font-weight="400" font-size="12.96px" dy="6.29844">2011 RUS/NLD/FRA: <tspan font-weight="400" font-size="19.04px">64</tspan></text>
+<rect id="label14_bg" class="for_r14" x="452.03281" y="491.2875" width="154.10031" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label14" class="for_r14" text-anchor="start" x="456.71099" y="504.71952" font-weight="400" font-size="12.96px" dy="6.29844">2011 CHN/KAZ/IRQ: <tspan font-weight="400" font-size="19.04px">20</tspan></text>
+<rect id="label15_bg" class="for_r15" x="452.03281" y="246.81875" width="157.70969" height="26.53438" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label15" class="for_r15" text-anchor="start" x="456.71099" y="260.26245" font-weight="400" font-size="12.96px" dy="6.29844">2011 JPN/KOR/SGP: <tspan font-weight="400" font-size="19.04px">67</tspan></text>
+<rect id="label16_bg" class="for_r16" x="452.03281" y="168.225" width="142.08469" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label16" class="for_r16" text-anchor="start" x="456.71099" y="181.66299" font-weight="400" font-size="12.96px" dy="6.29844">2011 SEN/BEN/MLI: <tspan font-weight="400" font-size="19.04px">4</tspan></text>
+<rect id="label17_bg" class="for_r17" x="452.03281" y="326.6625" width="141.33469" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label17" class="for_r17" text-anchor="start" x="456.71099" y="340.09886" font-weight="400" font-size="12.96px" dy="6.29844">2011 FJI/COK/NRU: <tspan font-weight="400" font-size="19.04px">6</tspan></text>
+<rect id="label18_bg" class="for_r18" x="671.23594" y="84.08437" width="157.70969" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label18" class="for_r18" text-anchor="start" x="675.91402" y="97.52172" font-weight="400" font-size="12.96px" dy="6.29844">2016 USA/CAN/ESP: <tspan font-weight="400" font-size="19.04px">44</tspan></text>
+<rect id="label19_bg" class="for_r19" x="671.23594" y="176.2875" width="151.20969" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label19" class="for_r19" text-anchor="start" x="675.91402" y="189.7277" font-weight="400" font-size="12.96px" dy="6.29844">2016 IND/IRQ/NGA: <tspan font-weight="400" font-size="19.04px">49</tspan></text>
+<rect id="label20_bg" class="for_r20" x="671.23594" y="275.30313" width="156.99094" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label20" class="for_r20" text-anchor="start" x="675.91402" y="288.73694" font-weight="400" font-size="12.96px" dy="6.29844">2016 KOR/JPN/SAU: <tspan font-weight="400" font-size="19.04px">55</tspan></text>
+<rect id="label21_bg" class="for_r21" x="671.23594" y="443.00625" width="158.42844" height="26.53438" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label21" class="for_r21" text-anchor="start" x="675.91402" y="456.44998" font-weight="400" font-size="12.96px" dy="6.29844">2016 RUS/NLD/DEU: <tspan font-weight="400" font-size="19.04px">58</tspan></text>
+<rect id="label22_bg" class="for_r22" x="671.23594" y="358.225" width="154.81906" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label22" class="for_r22" text-anchor="start" x="675.91402" y="371.66574" font-weight="400" font-size="12.96px" dy="6.29844">2016 CHN/IRN/BRA: <tspan font-weight="400" font-size="19.04px">23</tspan></text>
+<rect id="label23_bg" class="for_r23" x="890.43906" y="200.1" width="154.81906" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label23" class="for_r23" text-anchor="start" x="895.11706" y="213.5378" font-weight="400" font-size="12.96px" dy="6.29844">2020 IND/KOR/ARE: <tspan font-weight="400" font-size="19.04px">47</tspan></text>
+<rect id="label24_bg" class="for_r24" x="890.43906" y="68.88125" width="159.14719" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label24" class="for_r24" text-anchor="start" x="895.11706" y="82.31497" font-weight="400" font-size="12.96px" dy="6.29844">2020 USA/MEX/BRA: <tspan font-weight="400" font-size="19.04px">47</tspan></text>
+<rect id="label25_bg" class="for_r25" x="890.43906" y="415.44375" width="158.42844" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label25" class="for_r25" text-anchor="start" x="895.11706" y="428.87367" font-weight="400" font-size="12.96px" dy="6.29844">2020 RUS/NLD/DEU: <tspan font-weight="400" font-size="19.04px">75</tspan></text>
+<rect id="label26_bg" class="for_r26" x="890.43906" y="299.11563" width="157.69406" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label26" class="for_r26" text-anchor="start" x="895.11706" y="312.54704" font-weight="400" font-size="12.96px" dy="6.29844">2020 CHN/JPN/SGP: <tspan font-weight="400" font-size="19.04px">57</tspan></text>
+<rect id="label27_bg" class="for_r27" x="890.43906" y="134.49062" width="142.78781" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label27" class="for_r27" text-anchor="start" x="895.11706" y="147.92639" font-weight="400" font-size="12.96px" dy="6.29844">2020 SEN/MLI/NER: <tspan font-weight="400" font-size="19.04px">3</tspan></text>
+<rect id="label28_bg" class="for_r28" x="1109.64219" y="111.70937" width="158.42844" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label28" class="for_r28" text-anchor="start" x="1114.32009" y="125.1413" font-weight="400" font-size="12.96px" dy="6.29844">2022 USA/ESP/NGA: <tspan font-weight="400" font-size="19.04px">65</tspan></text>
+<rect id="label29_bg" class="for_r29" x="1109.64219" y="238.5375" width="156.25656" height="26.53438" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label29" class="for_r29" text-anchor="start" x="1114.32009" y="251.98206" font-weight="400" font-size="12.96px" dy="6.29844">2022 KOR/CHN/IND: <tspan font-weight="400" font-size="19.04px">84</tspan></text>
+<rect id="label30_bg" class="for_r30" x="1109.64219" y="470.00625" width="159.14719" height="26.53438" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label30" class="for_r30" text-anchor="start" x="1114.32009" y="483.45108" font-weight="400" font-size="12.96px" dy="6.29844">2022 RUS/NLD/GBR: <tspan font-weight="400" font-size="19.04px">42</tspan></text>
+<rect id="label31_bg" class="for_r31" x="1109.64219" y="338.7875" width="149.77219" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label31" class="for_r31" text-anchor="start" x="1114.32009" y="352.22826" font-weight="400" font-size="12.96px" dy="6.29844">2022 ITA/IRQ/GRC: <tspan font-weight="400" font-size="19.04px">22</tspan></text>
+<rect id="label32_bg" class="for_r32" x="1109.64219" y="398.225" width="156.99094" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label32" class="for_r32" text-anchor="start" x="1114.32009" y="411.65489" font-weight="400" font-size="12.96px" dy="6.29844">2022 SAU/EGY/PHL: <tspan font-weight="400" font-size="19.04px">18</tspan></text>
+<rect id="label33_bg" class="for_r33" x="1328.84531" y="61.99063" width="157.70969" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label33" class="for_r33" text-anchor="start" x="1333.52312" y="75.4224" font-weight="400" font-size="12.96px" dy="6.29844">2024 USA/CAN/ESP: <tspan font-weight="400" font-size="19.04px">52</tspan></text>
+<rect id="label34_bg" class="for_r34" x="1328.84531" y="496.475" width="157.69406" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label34" class="for_r34" text-anchor="start" x="1333.52312" y="509.91045" font-weight="400" font-size="12.96px" dy="6.29844">2024 NLD/GBR/FRA: <tspan font-weight="400" font-size="19.04px">42</tspan></text>
+<rect id="label35_bg" class="for_r35" x="1328.84531" y="134.39687" width="152.86594" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label35" class="for_r35" text-anchor="start" x="1333.52312" y="147.83708" font-weight="400" font-size="12.96px" dy="6.29844">2024 GUY/ROU/MDA: <tspan font-weight="400" font-size="19.04px">9</tspan></text>
+<rect id="label36_bg" class="for_r36" x="1328.84531" y="201.24062" width="159.14719" height="26.53438" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label36" class="for_r36" text-anchor="start" x="1333.52312" y="214.68545" font-weight="400" font-size="12.96px" dy="6.29844">2024 KOR/AUS/ARE: <tspan font-weight="400" font-size="19.04px">43</tspan></text>
+<rect id="label37_bg" class="for_r37" x="1328.84531" y="427.14688" width="153.39719" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label37" class="for_r37" text-anchor="start" x="1333.52312" y="440.58816" font-weight="400" font-size="12.96px" dy="6.29844">2024 SAU/EGY/ISR: <tspan font-weight="400" font-size="19.04px">14</tspan></text>
+<rect id="label38_bg" class="for_r38" x="1328.84531" y="303.35" width="155.52219" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label38" class="for_r38" text-anchor="start" x="1333.52312" y="316.78708" font-weight="400" font-size="12.96px" dy="6.29844">2024 CHN/IND/RUS: <tspan font-weight="400" font-size="19.04px">66</tspan></text>
+<rect id="label39_bg" class="for_r39" x="1328.84531" y="381.33438" width="140.61594" height="26.51875" rx="4" fill="#fff" fill-opacity="0.75" stroke="none" stroke-width="0" stroke-opacity="0"></rect>
+<text id="label39" class="for_r39" text-anchor="start" x="1333.52312" y="394.76805" font-weight="400" font-size="12.96px" dy="6.29844">2024 FJI/COK/WLF: <tspan font-weight="400" font-size="19.04px">4</tspan></text>
+</g>
+</g></svg>

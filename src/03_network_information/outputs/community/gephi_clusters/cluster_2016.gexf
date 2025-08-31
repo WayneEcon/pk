@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-08-30">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <nodes>
+      <node id="44" label="44">
+        <viz:size value="44.0" />
+      </node>
+      <node id="49" label="49">
+        <viz:size value="49.0" />
+      </node>
+      <node id="55" label="55">
+        <viz:size value="55.0" />
+      </node>
+      <node id="58" label="58">
+        <viz:size value="58.0" />
+      </node>
+      <node id="23" label="23">
+        <viz:size value="23.0" />
+      </node>
+    </nodes>
+    <edges>
+      <edge source="44" target="49" id="0" weight="15968908058.33" />
+      <edge source="44" target="55" id="1" weight="15704046305.02" />
+      <edge source="44" target="58" id="2" weight="36447525946.91" />
+      <edge source="44" target="23" id="3" weight="21244905569.68" />
+      <edge source="49" target="44" id="4" weight="26412394285.84" />
+      <edge source="49" target="55" id="5" weight="39715487766.28" />
+      <edge source="49" target="58" id="6" weight="27599384888.31" />
+      <edge source="49" target="23" id="7" weight="22089606239.870003" />
+      <edge source="55" target="44" id="8" weight="12475516454.74" />
+      <edge source="55" target="49" id="9" weight="54341167620.810005" />
+      <edge source="55" target="58" id="10" weight="24947004587.56" />
+      <edge source="55" target="23" id="11" weight="65454340754.590004" />
+      <edge source="58" target="44" id="12" weight="37948580672.03" />
+      <edge source="58" target="49" id="13" weight="32836251352.59" />
+      <edge source="58" target="55" id="14" weight="27172875513.29" />
+      <edge source="58" target="23" id="15" weight="10403418319.73" />
+      <edge source="23" target="44" id="16" weight="13456342025.93" />
+      <edge source="23" target="49" id="17" weight="15611031021.8" />
+      <edge source="23" target="55" id="18" weight="29585129271.46" />
+      <edge source="23" target="58" id="19" weight="9283836052.01" />
+    </edges>
+  </graph>
+</gexf>

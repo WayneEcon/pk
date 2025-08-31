@@ -1,0 +1,230 @@
+country_code,country_name,region,out_degree,in_degree,out_strength,in_strength,total_strength
+ISR,Israel,Other,2,0,638264667.552,0.0,638264667.552
+ABW,Aruba,Other,0,0,0.0,0.0,0.0
+ARE,United Arab Emirates,Middle_East,7,2,57853571642.315,3912983862.3599997,61766555504.675
+COL,Colombia,Latin_America,1,0,4724395629.0,0.0,4724395629.0
+CRI,Costa Rica,Other,0,0,0.0,0.0,0.0
+CUW,Cura_o,Other,0,0,0.0,0.0,0.0
+DOM,Dominican Rep.,Other,0,0,0.0,0.0,0.0
+GRD,Grenada,Other,0,1,0.0,26471547.67,26471547.67
+GTM,Guatemala,Other,0,0,0.0,0.0,0.0
+KOR,Rep. of Korea,Asia_Pacific,4,7,4488849195.698,60618396647.0,65107245842.698
+NLD,Netherlands,Europe,4,5,27557889085.288998,25853808929.642998,53411698014.93199
+OMN,Oman,Middle_East,1,0,14172998184.0,0.0,14172998184.0
+PAN,Panama,Other,0,0,0.0,0.0,0.0
+USA,USA,North_America,9,5,87364085131.37,45869218048.0,133233303179.37
+AFG,Afghanistan,Other,0,0,0.0,0.0,0.0
+IRN,Iran,Middle_East,0,0,0.0,0.0,0.0
+LVA,Latvia,Other,0,1,0.0,368482093.96900004,368482093.96900004
+MOZ,Mozambique,Other,0,0,0.0,0.0,0.0
+PAK,Pakistan,Other,0,1,0.0,3571092073.398,3571092073.398
+SGP,Singapore,Asia_Pacific,5,3,14516736815.105,18767408268.656998,33284145083.761997
+TJK,Tajikistan,Other,0,0,0.0,0.0,0.0
+UZB,Uzbekistan,Former_USSR,0,0,0.0,0.0,0.0
+AGO,Angola,Africa,1,0,14686950196.0,0.0,14686950196.0
+BEL,Belgium,Europe,4,1,15102505661.736,13308754945.83,28411260607.566
+BEN,Benin,Other,0,0,0.0,0.0,0.0
+BFA,Burkina Faso,Other,0,1,0.0,98786052.48,98786052.48
+BRA,Brazil,Latin_America,1,1,14298780847.0,8021632437.0,22320413284.0
+CAN,Canada,North_America,1,1,13403290614.0,15212471837.7,28615762451.7
+CHL,Chile,Latin_America,1,0,159072228.7,0.0,159072228.7
+CHN,China,Asia_Pacific,6,7,14465102000.593,93656305317.0,108121407317.593
+COD,Dem. Rep. of the Congo,Other,0,0,0.0,0.0,0.0
+COG,Congo,Other,0,0,0.0,0.0,0.0
+CPV,Cabo Verde,Other,0,0,0.0,0.0,0.0
+ESP,Spain,Europe,2,2,1751635693.176,6985039151.6,8736674844.776001
+FRA,France,Europe,1,3,513987431.644,10602798198.661,11116785630.304998
+GAB,Gabon,Other,0,0,0.0,0.0,0.0
+GBR,United Kingdom,Europe,4,2,11561698598.026,16441147971.523,28002846569.549
+GRC,Greece,Other,4,0,2103216160.703,0.0,2103216160.703
+IDN,Indonesia,Asia_Pacific,1,2,2225759047.67,6084103463.0,8309862510.67
+IND,India,Asia_Pacific,3,7,4375324871.809999,66797657794.268,71172982666.078
+ITA,Italy,Europe,2,3,747616992.362,14536964456.338001,15284581448.7
+JPN,Japan,Asia_Pacific,0,4,0.0,64776970429.52,64776970429.52
+KWT,Kuwait,Middle_East,2,0,15403221035.0,0.0,15403221035.0
+MAR,Morocco,Other,0,1,0.0,962812300.75,962812300.75
+MMR,Myanmar,Other,1,1,1838504214.702,1818822571.0,3657326785.7019997
+MYS,Malaysia,Asia_Pacific,3,3,13464290180.687,8024440678.005,21488730858.692
+NER,Niger,Other,1,0,98786052.48,0.0,98786052.48
+NOR,Norway,Europe,3,1,18221382110.607998,773345835.355,18994727945.962997
+PHL,Philippines,Other,0,2,0.0,2549964689.0,2549964689.0
+PRT,Portugal,Other,0,1,0.0,788823392.426,788823392.426
+SAU,Saudi Arabia,Middle_East,4,1,55401416543.263,1028363474.693,56429780017.956
+SEN,Senegal,Other,1,0,399631469.888,0.0,399631469.888
+STP,Sao Tome and Principe,Other,0,0,0.0,0.0,0.0
+TGO,Togo,Other,1,0,200837223.5,0.0,200837223.5
+THA,Thailand,Asia_Pacific,2,2,1086493245.03,6625931168.752,7712424413.782
+TUR,T_kiye,Other,2,1,583276475.0,984249808.0,1567526283.0
+TZA,United Rep. of Tanzania,Other,0,0,0.0,0.0,0.0
+URY,Uruguay,Other,0,0,0.0,0.0,0.0
+ZAF,South Africa,Africa,1,0,477836063.18200004,0.0,477836063.18200004
+AIA,Anguilla,Other,0,0,0.0,0.0,0.0
+MSR,Montserrat,Other,0,0,0.0,0.0,0.0
+ALB,Albania,Other,0,0,0.0,0.0,0.0
+AUT,Austria,Other,2,1,1332981725.1,1571116925.621,2904098650.7209997
+BGR,Bulgaria,Other,0,1,0.0,290847264.202,290847264.202
+BIH,Bosnia Herzegovina,Other,0,2,0.0,344775734.15,344775734.15
+CHE,Switzerland,Other,2,2,196286738.26999998,2278571172.32,2474857910.59
+CIV,C_e d'Ivoire,Other,2,0,562855645.5999999,0.0,562855645.5999999
+CYP,Cyprus,Other,0,2,0.0,633816230.155,633816230.155
+DEU,Germany,Europe,3,6,4365491514.297,34137095145.983997,38502586660.281
+DNK,Denmark,Europe,0,1,0.0,434890509.84199995,434890509.84199995
+EGY,Egypt,Africa,1,0,1028363474.693,0.0,1028363474.693
+EST,Estonia,Other,0,1,0.0,238475325.36,238475325.36
+GEO,Georgia,Other,0,0,0.0,0.0,0.0
+HRV,Croatia,Other,1,2,231794360.95999998,475380978.0,707175338.96
+LBN,Lebanon,Other,0,2,0.0,1196871344.0,1196871344.0
+LKA,Sri Lanka,Other,0,0,0.0,0.0,0.0
+MDA,Rep. of Moldova,Other,0,1,0.0,276003720.0,276003720.0
+MKD,North Macedonia,Other,0,1,0.0,268086521.57999998,268086521.57999998
+MNE,Montenegro,Other,0,0,0.0,0.0,0.0
+POL,Poland,Other,1,1,443682963.0,7215827232.0,7659510195.0
+ROU,Romania,Other,2,1,566850984.202,437528473.42,1004379457.622
+SRB,Serbia,Other,1,1,112981373.18999998,273066228.0,386047601.19
+SVN,Slovenia,Other,1,1,261444027.0,215785213.1,477229240.1
+UKR,Ukraine,Other,0,1,0.0,1319885150.8,1319885150.8
+AND,Andorra,Other,0,0,0.0,0.0,0.0
+BDI,Burundi,Other,0,0,0.0,0.0,0.0
+KIR,Kiribati,Other,0,0,0.0,0.0,0.0
+LUX,Luxembourg,Other,0,0,0.0,0.0,0.0
+PER,Peru,Latin_America,0,0,0.0,0.0,0.0
+PNG,Papua New Guinea,Other,0,0,0.0,0.0,0.0
+SWZ,Eswatini,Other,0,0,0.0,0.0,0.0
+ARG,Argentina,Latin_America,0,1,0.0,968823787.6,968823787.6
+ARM,Armenia,Other,0,0,0.0,0.0,0.0
+ATG,Antigua and Barbuda,Other,1,0,59600594.32,0.0,59600594.32
+AUS,Australia,Asia_Pacific,4,4,54648735453.255005,9196150285.282,63844885738.537
+AZE,Azerbaijan,Former_USSR,1,0,3629191288.138,0.0,3629191288.138
+BGD,Bangladesh,Other,0,1,0.0,772624601.0,772624601.0
+BHR,Bahrain,Middle_East,1,0,1693692896.95,0.0,1693692896.95
+BHS,Bahamas,Other,0,0,0.0,0.0,0.0
+BLR,Belarus,Other,1,1,1319885150.8,6079280600.0,7399165750.8
+BOL,Bolivia (Plurinational State of),Other,1,1,968823787.6,159072228.7,1127896016.3
+BRB,Barbados,Other,0,0,0.0,0.0,0.0
+BRN,Brunei Darussalam,Other,0,0,0.0,0.0,0.0
+BTN,Bhutan,Other,0,0,0.0,0.0,0.0
+BWA,Botswana,Other,0,1,0.0,477836063.18200004,477836063.18200004
+CAF,Central African Rep.,Other,0,0,0.0,0.0,0.0
+CMR,Cameroon,Other,0,2,0.0,318303081.8,318303081.8
+COM,Comoros,Other,0,0,0.0,0.0,0.0
+CYM,Cayman Isds,Other,1,0,26471547.67,0.0,26471547.67
+CZE,Czechia,Other,0,2,0.0,1473473811.0,1473473811.0
+DJI,Djibouti,Other,0,0,0.0,0.0,0.0
+DZA,Algeria,Africa,3,0,8956055910.4,0.0,8956055910.4
+ECU,Ecuador,Latin_America,0,0,0.0,0.0,0.0
+ERI,Eritrea,Other,0,0,0.0,0.0,0.0
+ETH,Ethiopia,Other,0,0,0.0,0.0,0.0
+FIN,Finland,Other,1,1,1254206241.4080002,815863597.664,2070069839.0720003
+FJI,Fiji,Other,0,0,0.0,0.0,0.0
+GHA,Ghana,Other,0,0,0.0,0.0,0.0
+GIN,Guinea,Other,0,0,0.0,0.0,0.0
+GMB,Gambia,Other,0,0,0.0,0.0,0.0
+GNB,Guinea-Bissau,Other,0,0,0.0,0.0,0.0
+GNQ,Equatorial Guinea,Other,0,0,0.0,0.0,0.0
+GUM,Guam,Other,0,0,0.0,0.0,0.0
+GUY,Guyana,Other,0,0,0.0,0.0,0.0
+HKG,"China, Hong Kong SAR",Other,0,2,0.0,5074413776.065001,5074413776.065001
+HND,Honduras,Other,0,0,0.0,0.0,0.0
+HTI,Haiti,Other,0,0,0.0,0.0,0.0
+IRL,Ireland,Other,0,1,0.0,2003658262.01,2003658262.01
+IRQ,Iraq,Middle_East,1,0,15880534880.0,0.0,15880534880.0
+ISL,Iceland,Other,0,0,0.0,0.0,0.0
+JAM,Jamaica,Other,0,0,0.0,0.0,0.0
+JOR,Jordan,Other,0,0,0.0,0.0,0.0
+KAZ,Kazakhstan,Former_USSR,1,0,2503912000.354,0.0,2503912000.354
+KEN,Kenya,Other,0,0,0.0,0.0,0.0
+KGZ,Kyrgyzstan,Other,0,0,0.0,0.0,0.0
+KHM,Cambodia,Other,0,2,0.0,1057237846.02,1057237846.02
+LAO,Lao People's Dem. Rep.,Other,0,1,0.0,492529229.76000005,492529229.76000005
+LBR,Liberia,Other,0,1,0.0,295203784.4,295203784.4
+LBY,Libya,Africa,0,2,0.0,1048960717.632,1048960717.632
+LSO,Lesotho,Other,0,0,0.0,0.0,0.0
+LTU,Lithuania,Other,2,0,606957419.329,0.0,606957419.329
+MDG,Madagascar,Other,0,0,0.0,0.0,0.0
+MDV,Maldives,Other,0,0,0.0,0.0,0.0
+MEX,Mexico,North_America,1,1,10239277865.0,22061494708.0,32300772573.0
+MLI,Mali,Other,0,2,0.0,667283331.088,667283331.088
+MLT,Malta,Other,0,0,0.0,0.0,0.0
+MNG,Mongolia,Other,0,0,0.0,0.0,0.0
+MRT,Mauritania,Other,0,0,0.0,0.0,0.0
+MUS,Mauritius,Other,0,0,0.0,0.0,0.0
+MWI,Malawi,Other,0,0,0.0,0.0,0.0
+NGA,Nigeria,Africa,2,2,10523583229.1,4173987453.562,14697570682.662
+NIC,Nicaragua,Other,0,0,0.0,0.0,0.0
+NPL,Nepal,Other,0,1,0.0,1171784098.3999999,1171784098.3999999
+NZL,New Zealand,Other,0,1,0.0,730502298.061,730502298.061
+PRY,Paraguay,Other,0,0,0.0,0.0,0.0
+PSE,State of Palestine,Other,0,1,0.0,380974381.32000005,380974381.32000005
+QAT,Qatar,Middle_East,3,0,23304034248.9,0.0,23304034248.9
+RUS,Russian Federation,Former_USSR,7,0,57376212136.81,0.0,57376212136.81
+RWA,Rwanda,Other,0,1,0.0,78820879.97,78820879.97
+SDN,Sudan,Other,0,0,0.0,0.0,0.0
+SLE,Sierra Leone,Other,0,0,0.0,0.0,0.0
+SLV,El Salvador,Other,0,0,0.0,0.0,0.0
+SOM,Somalia,Other,0,0,0.0,0.0,0.0
+SSD,South Sudan,Other,0,0,0.0,0.0,0.0
+SUR,Suriname,Other,0,1,0.0,59600594.32,59600594.32
+SWE,Sweden,Europe,3,3,2024099942.861,6336099604.888,8360199547.749
+SYC,Seychelles,Other,0,0,0.0,0.0,0.0
+SYR,Syria,Other,0,1,0.0,189068481.0,189068481.0
+TCD,Chad,Other,0,0,0.0,0.0,0.0
+TKM,Turkmenistan,Former_USSR,0,0,0.0,0.0,0.0
+TTO,Trinidad and Tobago,Other,0,0,0.0,0.0,0.0
+TUN,Tunisia,Other,0,1,0.0,354596619.93,354596619.93
+UGA,Uganda,Other,0,0,0.0,0.0,0.0
+VEN,Venezuela,Latin_America,0,0,0.0,0.0,0.0
+VNM,Viet Nam,Other,1,1,463273830.75,1163106942.68,1626380773.43
+WSM,Samoa,Other,0,0,0.0,0.0,0.0
+YEM,Yemen,Other,0,0,0.0,0.0,0.0
+ZMB,Zambia,Other,0,0,0.0,0.0,0.0
+ZWE,Zimbabwe,Other,0,0,0.0,0.0,0.0
+CUB,Cuba,Other,0,0,0.0,0.0,0.0
+ASM,American Samoa,Other,0,0,0.0,0.0,0.0
+SVK,Slovakia,Other,0,0,0.0,0.0,0.0
+ATA,Antarctica,Other,0,0,0.0,0.0,0.0
+BES,Bonaire,Other,0,0,0.0,0.0,0.0
+BMU,Bermuda,Other,0,0,0.0,0.0,0.0
+DMA,Dominica,Other,0,0,0.0,0.0,0.0
+GIB,Gibraltar,Other,0,0,0.0,0.0,0.0
+KNA,Saint Kitts and Nevis,Other,0,0,0.0,0.0,0.0
+LCA,Saint Lucia,Other,0,0,0.0,0.0,0.0
+SXM,Sint Maarten,Other,0,0,0.0,0.0,0.0
+VCT,Saint Vincent and the Grenadines,Other,0,0,0.0,0.0,0.0
+VGB,Br. Virgin Isds,Other,0,0,0.0,0.0,0.0
+CCK,Cocos Isds,Other,0,0,0.0,0.0,0.0
+COK,Cook Isds,Other,0,0,0.0,0.0,0.0
+CXR,Christmas Isds,Other,0,0,0.0,0.0,0.0
+MHL,Marshall Isds,Other,0,0,0.0,0.0,0.0
+NCL,New Caledonia,Other,0,0,0.0,0.0,0.0
+NFK,Norfolk Isds,Other,0,0,0.0,0.0,0.0
+NRU,Nauru,Other,0,0,0.0,0.0,0.0
+PLW,Palau,Other,0,0,0.0,0.0,0.0
+PYF,French Polynesia,Other,0,0,0.0,0.0,0.0
+SLB,Solomon Isds,Other,0,0,0.0,0.0,0.0
+TLS,Timor-Leste,Other,0,0,0.0,0.0,0.0
+TON,Tonga,Other,0,0,0.0,0.0,0.0
+VUT,Vanuatu,Other,0,0,0.0,0.0,0.0
+HUN,Hungary,Other,3,1,924531652.4200001,1117196512.0,2041728164.42
+MAC,"China, Macao SAR",Other,0,0,0.0,0.0,0.0
+SMR,San Marino,Other,0,0,0.0,0.0,0.0
+FRO,Faroe Isds,Other,0,0,0.0,0.0,0.0
+GRL,Greenland,Other,0,0,0.0,0.0,0.0
+WLF,Wallis and Futuna Isds,Other,0,0,0.0,0.0,0.0
+TCA,Turks and Caicos Isds,Other,0,0,0.0,0.0,0.0
+BLZ,Belize,Other,0,0,0.0,0.0,0.0
+BLM,Saint Barth_emy,Other,0,0,0.0,0.0,0.0
+FLK,Falkland Isds (Malvinas),Other,0,0,0.0,0.0,0.0
+NIU,Niue,Other,0,0,0.0,0.0,0.0
+SHN,Saint Helena,Other,0,0,0.0,0.0,0.0
+TUV,Tuvalu,Other,0,0,0.0,0.0,0.0
+SPM,Saint Pierre and Miquelon,Other,0,0,0.0,0.0,0.0
+SGS,South Georgia and the South Sandwich Islands,Other,0,0,0.0,0.0,0.0
+PRK,Dem. People's Rep. of Korea,Other,0,0,0.0,0.0,0.0
+FSM,FS Micronesia,Other,0,0,0.0,0.0,0.0
+ATF,Fr. South Antarctic Terr.,Other,0,0,0.0,0.0,0.0
+MNP,N. Mariana Isds,Other,0,0,0.0,0.0,0.0
+PCN,Pitcairn,Other,0,0,0.0,0.0,0.0
+VAT,Holy See (Vatican City State),Other,0,0,0.0,0.0,0.0
+UMI,United States Minor Outlying Islands,Other,0,0,0.0,0.0,0.0
+ESH,Western Sahara,Other,0,0,0.0,0.0,0.0
+TKL,Tokelau,Other,0,0,0.0,0.0,0.0

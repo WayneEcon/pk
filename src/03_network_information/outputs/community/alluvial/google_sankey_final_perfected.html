@@ -1,0 +1,824 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community Evolution Sankey Chart</title>
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+    h1 { text-align: center; }
+    .chart-container {
+        position: relative;
+        width: 95%;
+        margin: 0 auto;
+    }
+    #sankey_chart {
+      width: 100%;
+      height: 1200px;
+    }
+    .year-axis {
+        position: relative;
+        width: 100%;
+        height: 30px;
+        margin-top: 5px;
+        border-top: 2px solid #333;
+    }
+    .year-label {
+        position: absolute;
+        top: 10px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Community Evolution</h1>
+  <div class="chart-container">
+    <div id="sankey_chart"></div>
+    <div class='year-axis'><div class='year-label' style='left: 2.0%; transform: translateX(0%);'>2001</div><div class='year-label' style='left: 16.666666666666664%; transform: translateX(-50%);'>2007</div><div class='year-label' style='left: 33.33333333333333%; transform: translateX(-50%);'>2011</div><div class='year-label' style='left: 50.0%; transform: translateX(-50%);'>2016</div><div class='year-label' style='left: 66.66666666666666%; transform: translateX(-50%);'>2020</div><div class='year-label' style='left: 83.33333333333334%; transform: translateX(-50%);'>2022</div><div class='year-label' style='left: 98.0%; transform: translateX(-100%);'>2024</div></div>
+  </div>
+
+  <script type="text/javascript">
+    google.charts.load('current', {'packages':['sankey']});
+    google.charts.setOnLoadCallback(drawChart);
+
+    function drawChart() {
+      var data = new google.visualization.DataTable();
+      data.addColumn('string', 'From');
+      data.addColumn('string', 'To');
+      data.addColumn('number', 'Weight');
+      
+      var rawData = [
+  [
+    "2001 | ARE/IRN/PHL/MAR/KEN",
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    8
+  ],
+  [
+    "2001 | ARE/IRN/PHL/MAR/KEN",
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    2
+  ],
+  [
+    "2001 | ARE/IRN/PHL/MAR/KEN",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    5
+  ],
+  [
+    "2001 | ARE/IRN/PHL/MAR/KEN",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    1
+  ],
+  [
+    "2001 | CUB/BLZ",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    2
+  ],
+  [
+    "2001 | ITA/ESP/DZA/LBY/UKR",
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    3
+  ],
+  [
+    "2001 | ITA/ESP/DZA/LBY/UKR",
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    8
+  ],
+  [
+    "2001 | ITA/ESP/DZA/LBY/UKR",
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    20
+  ],
+  [
+    "2001 | ITA/ESP/DZA/LBY/UKR",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    1
+  ],
+  [
+    "2001 | ITA/ESP/DZA/LBY/UKR",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    5
+  ],
+  [
+    "2001 | JPN/SAU/KOR/SGP/CHN",
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    43
+  ],
+  [
+    "2001 | JPN/SAU/KOR/SGP/CHN",
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    2
+  ],
+  [
+    "2001 | JPN/SAU/KOR/SGP/CHN",
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    1
+  ],
+  [
+    "2001 | JPN/SAU/KOR/SGP/CHN",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    14
+  ],
+  [
+    "2001 | JPN/SAU/KOR/SGP/CHN",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    2
+  ],
+  [
+    "2001 | RUS/GBR/NLD/DEU/FRA",
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    2
+  ],
+  [
+    "2001 | RUS/GBR/NLD/DEU/FRA",
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    17
+  ],
+  [
+    "2001 | RUS/GBR/NLD/DEU/FRA",
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    17
+  ],
+  [
+    "2001 | RUS/GBR/NLD/DEU/FRA",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    4
+  ],
+  [
+    "2001 | RUS/GBR/NLD/DEU/FRA",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    4
+  ],
+  [
+    "2001 | RWA/BVT",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    1
+  ],
+  [
+    "2001 | USA/CAN/NGA/VEN/MEX",
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    6
+  ],
+  [
+    "2001 | USA/CAN/NGA/VEN/MEX",
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    2
+  ],
+  [
+    "2001 | USA/CAN/NGA/VEN/MEX",
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    2
+  ],
+  [
+    "2001 | USA/CAN/NGA/VEN/MEX",
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    20
+  ],
+  [
+    "2001 | USA/CAN/NGA/VEN/MEX",
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    31
+  ],
+  [
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    7
+  ],
+  [
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    "2011 | FJI/COK/NRU/WLF/TUV",
+    6
+  ],
+  [
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    42
+  ],
+  [
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    1
+  ],
+  [
+    "2007 | JPN/CHN/KOR/SGP/IRN",
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    6
+  ],
+  [
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    3
+  ],
+  [
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    1
+  ],
+  [
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    20
+  ],
+  [
+    "2007 | NLD/FRA/GBR/DEU/BEL",
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    5
+  ],
+  [
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    6
+  ],
+  [
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    1
+  ],
+  [
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    34
+  ],
+  [
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    "2011 | SEN/BEN/MLI/TGO",
+    1
+  ],
+  [
+    "2007 | RUS/ITA/ESP/LBY/POL",
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    2
+  ],
+  [
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    1
+  ],
+  [
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    23
+  ],
+  [
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    5
+  ],
+  [
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    "2011 | SEN/BEN/MLI/TGO",
+    3
+  ],
+  [
+    "2007 | SAU/IND/NGA/BRA/ZAF",
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    13
+  ],
+  [
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    3
+  ],
+  [
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    4
+  ],
+  [
+    "2007 | USA/DZA/CAN/IRQ/MEX",
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    38
+  ],
+  [
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    8
+  ],
+  [
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    2
+  ],
+  [
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    4
+  ],
+  [
+    "2011 | CHN/KAZ/IRQ/OMN/HKG",
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    6
+  ],
+  [
+    "2011 | FJI/COK/NRU/WLF/TUV",
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    1
+  ],
+  [
+    "2011 | FJI/COK/NRU/WLF/TUV",
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    4
+  ],
+  [
+    "2011 | FJI/COK/NRU/WLF/TUV",
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    1
+  ],
+  [
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    5
+  ],
+  [
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    17
+  ],
+  [
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    38
+  ],
+  [
+    "2011 | JPN/KOR/SGP/IND/SAU",
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    5
+  ],
+  [
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    3
+  ],
+  [
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    13
+  ],
+  [
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    3
+  ],
+  [
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    42
+  ],
+  [
+    "2011 | RUS/NLD/FRA/ITA/GBR",
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    3
+  ],
+  [
+    "2011 | SEN/BEN/MLI/TGO",
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    4
+  ],
+  [
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    5
+  ],
+  [
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    13
+  ],
+  [
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    6
+  ],
+  [
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    4
+  ],
+  [
+    "2011 | USA/NGA/CAN/ESP/DZA",
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    39
+  ],
+  [
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    16
+  ],
+  [
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    2
+  ],
+  [
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    3
+  ],
+  [
+    "2016 | CHN/IRN/BRA/AGO/OMN",
+    "2020 | USA/MEX/BRA/CAN/COL",
+    2
+  ],
+  [
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    8
+  ],
+  [
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    16
+  ],
+  [
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    16
+  ],
+  [
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    "2020 | SEN/MLI/NER",
+    3
+  ],
+  [
+    "2016 | IND/IRQ/NGA/KWT/GRC",
+    "2020 | USA/MEX/BRA/CAN/COL",
+    6
+  ],
+  [
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    29
+  ],
+  [
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    21
+  ],
+  [
+    "2016 | KOR/JPN/SAU/SGP/ARE",
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    4
+  ],
+  [
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    3
+  ],
+  [
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    3
+  ],
+  [
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    48
+  ],
+  [
+    "2016 | RUS/NLD/DEU/GBR/BEL",
+    "2020 | USA/MEX/BRA/CAN/COL",
+    4
+  ],
+  [
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    1
+  ],
+  [
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    4
+  ],
+  [
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    4
+  ],
+  [
+    "2016 | USA/CAN/ESP/DZA/VEN",
+    "2020 | USA/MEX/BRA/CAN/COL",
+    35
+  ],
+  [
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    44
+  ],
+  [
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    3
+  ],
+  [
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    3
+  ],
+  [
+    "2020 | CHN/JPN/SGP/MYS/QAT",
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    7
+  ],
+  [
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    4
+  ],
+  [
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    33
+  ],
+  [
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    1
+  ],
+  [
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    6
+  ],
+  [
+    "2020 | IND/KOR/ARE/AUS/SAU",
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    3
+  ],
+  [
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    13
+  ],
+  [
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    5
+  ],
+  [
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    37
+  ],
+  [
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    9
+  ],
+  [
+    "2020 | RUS/NLD/DEU/GBR/NGA",
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    11
+  ],
+  [
+    "2020 | SEN/MLI/NER",
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    3
+  ],
+  [
+    "2020 | USA/MEX/BRA/CAN/COL",
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    4
+  ],
+  [
+    "2020 | USA/MEX/BRA/CAN/COL",
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    2
+  ],
+  [
+    "2020 | USA/MEX/BRA/CAN/COL",
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    1
+  ],
+  [
+    "2020 | USA/MEX/BRA/CAN/COL",
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    40
+  ],
+  [
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    "2024 | CHN/IND/RUS/JPN/QAT",
+    5
+  ],
+  [
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    "2024 | KOR/AUS/ARE/MYS/SGP",
+    5
+  ],
+  [
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    "2024 | NLD/GBR/FRA/DEU/NOR",
+    6
+  ],
+  [
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    "2024 | SAU/EGY/ISR/BHS/BHR",
+    3
+  ],
+  [
+    "2022 | ITA/IRQ/GRC/LBY/TUR",
+    "2024 | USA/CAN/ESP/BRA/THA",
+    3
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | CHN/IND/RUS/JPN/QAT",
+    37
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | FJI/COK/WLF/NFK",
+    4
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | KOR/AUS/ARE/MYS/SGP",
+    31
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | NLD/GBR/FRA/DEU/NOR",
+    1
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | SAU/EGY/ISR/BHS/BHR",
+    5
+  ],
+  [
+    "2022 | KOR/CHN/IND/SGP/ARE",
+    "2024 | USA/CAN/ESP/BRA/THA",
+    5
+  ],
+  [
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    "2024 | CHN/IND/RUS/JPN/QAT",
+    11
+  ],
+  [
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    "2024 | GUY/ROU/MDA/LCA/BRB",
+    2
+  ],
+  [
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    "2024 | KOR/AUS/ARE/MYS/SGP",
+    2
+  ],
+  [
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    "2024 | NLD/GBR/FRA/DEU/NOR",
+    22
+  ],
+  [
+    "2022 | RUS/NLD/GBR/DEU/FRA",
+    "2024 | USA/CAN/ESP/BRA/THA",
+    5
+  ],
+  [
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    "2024 | CHN/IND/RUS/JPN/QAT",
+    5
+  ],
+  [
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    "2024 | KOR/AUS/ARE/MYS/SGP",
+    3
+  ],
+  [
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    "2024 | NLD/GBR/FRA/DEU/NOR",
+    3
+  ],
+  [
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    "2024 | SAU/EGY/ISR/BHS/BHR",
+    5
+  ],
+  [
+    "2022 | SAU/EGY/PHL/MAR/ISR",
+    "2024 | USA/CAN/ESP/BRA/THA",
+    2
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | CHN/IND/RUS/JPN/QAT",
+    8
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | GUY/ROU/MDA/LCA/BRB",
+    7
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | KOR/AUS/ARE/MYS/SGP",
+    2
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | NLD/GBR/FRA/DEU/NOR",
+    10
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | SAU/EGY/ISR/BHS/BHR",
+    1
+  ],
+  [
+    "2022 | USA/ESP/NGA/BRA/CAN",
+    "2024 | USA/CAN/ESP/BRA/THA",
+    37
+  ]
+];
+      
+      var displayData = rawData.map(function(row) {
+          return [
+              row[0].split(' | ')[1],
+              row[1].split(' | ')[1],
+              row[2]
+          ];
+      });
+
+      data.addRows(displayData);
+
+      var options = {
+        height: 1200,
+        sankey: {
+          node: {
+            label: { 
+              fontName: 'Arial',
+              fontSize: 12,
+              color: '#000',
+              bold: false
+            },
+            labelPadding: 10,
+            nodePadding: 20,
+            width: 25
+          },
+          link: {
+            colorMode: 'gradient',
+            colors: ['#a6cee3', '#1f78b4', '#b2df8a', '#33a02c', '#fb9a99', '#e31a1c', '#fdbf6f', '#ff7f00', '#cab2d6', '#6a3d9a']
+          }
+        }
+      };
+
+      var chart_div = document.getElementById('sankey_chart');
+      var chart = new google.visualization.Sankey(chart_div);
+
+      // --- JS Injection to force right-align labels ---
+      google.visualization.events.addListener(chart, 'ready', function () {
+        var chart_container = chart_div.getElementsByTagName('svg')[0];
+        var nodes = chart_container.getElementsByTagName('rect');
+        var labels = chart_container.getElementsByTagName('text');
+        
+        // The number of labels should match the number of nodes
+        if (labels.length === 0 || nodes.length === 0) return;
+
+        // Create a map of label text to the label element
+        var labelMap = {};
+        for (var i = 0; i < labels.length; i++) {
+            if (labels[i].getAttribute('text-anchor') === 'start' || labels[i].getAttribute('text-anchor') === 'end') {
+                labelMap[labels[i].textContent] = labels[i];
+            }
+        }
+
+        // Get unique node labels from the data table to match with elements
+        var uniqueNodes = data.getDistinctValues(0).concat(data.getDistinctValues(1));
+        uniqueNodes = uniqueNodes.filter((v, i, a) => a.indexOf(v) === i);
+
+        // Find the corresponding rect for each unique node label
+        uniqueNodes.forEach(function(nodeLabel) {
+            var labelElement = labelMap[nodeLabel];
+            if (!labelElement) return;
+
+            // Find the corresponding rect (node)
+            // This is a bit tricky as there's no direct link. We find it by position.
+            var labelY = parseFloat(labelElement.getAttribute('y'));
+            var correspondingNode = null;
+            for (var j = 0; j < nodes.length; j++) {
+                var nodeY = parseFloat(nodes[j].getAttribute('y'));
+                var nodeHeight = parseFloat(nodes[j].getAttribute('height'));
+                // Check if the label's y is within the node's y range
+                if (labelY >= nodeY && labelY <= nodeY + nodeHeight) {
+                    correspondingNode = nodes[j];
+                    break;
+                }
+            }
+
+            if (correspondingNode) {
+                var nodeX = parseFloat(correspondingNode.getAttribute('x'));
+                var nodeWidth = parseFloat(correspondingNode.getAttribute('width'));
+                
+                // Force the label to be on the right side of the node
+                labelElement.setAttribute('x', nodeX + nodeWidth + 5); // 5px padding
+                labelElement.setAttribute('text-anchor', 'start');
+            }
+        });
+      });
+
+      chart.draw(data, options);
+    }
+  </script>
+</body>
+</html>

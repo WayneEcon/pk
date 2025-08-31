@@ -68,7 +68,6 @@ class DataLoader:
             
             # 核心研究变量（来自08模块）
             'node_dli_us',         # Node-DLI_US: 美国锚定动态锁定指数
-            'vul_us',              # Vul_US: 美国锚定脆弱性指数
             'ovi_gas',             # 已从 'ovi' 更新
             'us_prod_shock',       # US_ProdShock: 美国产量冲击
             

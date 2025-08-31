@@ -59,11 +59,11 @@ class FinalDataLoader:
         self.price_quantity_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/08_variable_construction/outputs/price_quantity_variables.csv")
         
         # 6. DLI数据（两个选择）
-        self.dli_pagerank_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/04_dli_analysis/outputs/dli_pagerank.csv")
-        self.dli_export_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/04_dli_analysis/outputs/export_dli.csv")
+        self.dli_pagerank_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/07_dli_analysis/outputs/dli_pagerank.csv")
+        self.dli_export_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/07_dli_analysis/outputs/export_dli.csv")
         
         # 保留原有的距离数据路径
-        self.distance_data_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/04_dli_analysis/complete_us_distances_cepii.json")
+        self.distance_data_path = Path("/Users/ywz/Desktop/pku/美国能源独立/project/energy_network/src/07_dli_analysis/complete_us_distances_cepii.json")
         
         logger.info(f"092模块数据加载器初始化完成")
         logger.info(f"项目根目录: {self.project_root}")

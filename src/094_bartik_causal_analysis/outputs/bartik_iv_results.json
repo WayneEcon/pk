@@ -1,0 +1,47 @@
+{
+  "analysis_type": "bartik_iv_2sls",
+  "model_specification": {
+    "outcome_variable": "P_it",
+    "endogenous_variable": "ovi_gas",
+    "instrument": "bartik_shock",
+    "controls": [
+      "log_population",
+      "distance_to_us"
+    ],
+    "estimation_method": "2SLS with Two-Way Fixed Effects"
+  },
+  "first_stage": {
+    "stage": "first_stage",
+    "status": "failed",
+    "message": "缺少linearmodels库",
+    "sample_size": 0
+  },
+  "second_stage": {
+    "stage": "second_stage",
+    "status": "failed",
+    "message": "第一阶段失败",
+    "sample_size": 0
+  },
+  "diagnostics": {
+    "exogeneity_assessment": {
+      "theoretical_justification": "基期份额(2001)先于页岩革命，避免反向因果",
+      "timing_exogeneity": "✅ 2001年基期数据早于2008年页岩革命",
+      "technology_shock": "✅ 页岩革命主要由技术进步驱动，对个别国家外生",
+      "potential_violations": [
+        "预期效应：如果国家预期页岩革命并提前调整",
+        "遗漏变量：与基期贸易份额和后续韧性都相关的因素"
+      ]
+    }
+  },
+  "overall_assessment": {
+    "overall_validity": "❌ 因果识别存在问题",
+    "key_findings": [
+      "❌ 工具变量相关性不足",
+      "❌ 未发现显著因果效应"
+    ],
+    "recommendations": [
+      "考虑寻找更强的工具变量",
+      "需要改进识别策略"
+    ]
+  }
+}

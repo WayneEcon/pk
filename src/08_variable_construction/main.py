@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
 """
-主构建器 - 回归初心版
+主构建器 - Bartik IV增强版
 ===============================
 
 核心目标:
-根据research_outline.md（重构版），构建以下4个核心变量：
-1. Node-DLI_US: 美国锚定动态锁定指数 (来自04_dli_analysis)
+根据research_outline.md（重构版）+ Bartik IV因果识别需求，构建以下5个核心变量：
+1. Node-DLI_US: 美国锚定动态锁定指数 (来自07_dli_analysis)
 2. HHI_imports: 进口来源多样化指数 (替代vul_us，避免构造内生性)
 3. OVI: 天然气物理冗余指数 (LNG+管道/消费)
 4. US_ProdShock: 美国产量冲击 - AR(2)残差方法 (页岩革命外生冲击)
+5. Bartik_IV: 基于页岩革命的Bartik工具变量 (用于严格因果识别)
 
 输出:
 - analytical_panel.csv: 国别-年度面板数据 (500行×核心变量)
+- bartik_instruments.csv: Bartik工具变量 (用于094因果分析模块)
 - data_dictionary.md: 数据字典
 
 作者: Energy Network Analysis Team  
-版本: v3.0 - 回归初心版
+版本: v4.0 - Bartik IV增强版
 """
 
 import pandas as pd
@@ -36,6 +38,9 @@ from us_prod_shock_builder import USProdShockBuilder
 
 # 导入新的宏观控制变量构建器
 from macro_controls_builder import MacroControlsBuilder
+
+# 导入Bartik IV构建器 (用于现代因果识别)
+from bartik_iv_builder import BartikIVBuilder
 
 warnings.filterwarnings('ignore')
 
@@ -116,9 +121,9 @@ class VariableConstructor:
                 logger.warning(f"⚠️ 无法加载贸易数据: {str(e)}")
         
         # 加载03模块输出 - 网络指标
-        metrics_data_path = self.base_dir / "src" / "03_metrics"
+        metrics_data_path = self.base_dir / "src" / "03_network_information"
         
-        node_metrics_path = metrics_data_path / "node_centrality_metrics.csv"
+        node_metrics_path = metrics_data_path / "node_centrality_information.csv"
         if node_metrics_path.exists():
             try:
                 node_metrics = pd.read_csv(node_metrics_path)
@@ -128,7 +133,7 @@ class VariableConstructor:
                 logger.warning(f"⚠️ 无法加载节点指标: {str(e)}")
         
         # 加载04模块输出 - DLI数据
-        dli_panel_path = self.base_dir / "src" / "04_dli_analysis" / "outputs" / "dli_panel_data.csv"
+        dli_panel_path = self.base_dir / "src" / "07_dli_analysis" / "outputs" / "dli_panel_data.csv"
         if dli_panel_path.exists():
             try:
                 dli_data = pd.read_csv(dli_panel_path)
@@ -377,6 +382,54 @@ class VariableConstructor:
         
         return float(qty) * conversion_factor
     
+    def construct_bartik_instruments(self) -> Optional[pd.DataFrame]:
+        """
+        构建Bartik工具变量 (用于严格因果识别)
+        
+        基于页岩革命的能源结构冲击构造外生工具变量：
+        Bartik_Shock_it = Σ_k (Share_ik_2001 × USProd_Growth_kt)
+        
+        Returns:
+            Bartik工具变量DataFrame
+        """
+        logger.info("   构建Bartik工具变量（现代因果识别）...")
+        
+        try:
+            # 使用专门的Bartik IV构建器
+            bartik_builder = BartikIVBuilder(
+                base_dir=self.base_dir,
+                output_dir=self.output_dir,
+                temp_data_dir=self.temp_data_dir
+            )
+            
+            # 构建Bartik工具变量
+            bartik_data = bartik_builder.build_bartik_instrument()
+            
+            if bartik_data is None or len(bartik_data) == 0:
+                logger.error("❌ Bartik工具变量构建失败")
+                return None
+            
+            # 选择核心列用于合并（只保留必要的工具变量）
+            result_columns = ['country', 'year', 'bartik_shock']
+            available_columns = [col for col in result_columns if col in bartik_data.columns]
+            
+            if 'bartik_shock' not in available_columns:
+                logger.error("❌ Bartik数据缺少核心工具变量列")
+                return None
+            
+            result_df = bartik_data[available_columns].copy()
+            
+            logger.info(f"✅ Bartik工具变量构建完成: {len(result_df)} 观测值")
+            logger.info(f"   涵盖国家: {result_df['country'].nunique()} 个")
+            logger.info(f"   年份范围: {result_df['year'].min()}-{result_df['year'].max()}")
+            logger.info(f"   工具变量统计: 均值={result_df['bartik_shock'].mean():.4f}, 标准差={result_df['bartik_shock'].std():.4f}")
+            
+            return result_df
+            
+        except Exception as e:
+            logger.error(f"❌ Bartik工具变量构建失败: {str(e)}")
+            return None
+    
     def construct_core_variables(self) -> Dict[str, pd.DataFrame]:
         """构建核心变量"""
         logger.info("⚙️ 开始构建核心变量...")
@@ -409,6 +462,11 @@ class VariableConstructor:
         price_qty_data = self.construct_price_quantity_variables()
         if price_qty_data is not None:
             core_vars['price_quantity'] = price_qty_data
+        
+        # 6. 构建Bartik工具变量 (用于严格因果识别)
+        bartik_data = self.construct_bartik_instruments()
+        if bartik_data is not None:
+            core_vars['bartik_instruments'] = bartik_data
         
         self.core_variables = core_vars
         logger.info(f"✅ 核心变量构建完成，共 {len(core_vars)} 个变量")
@@ -471,6 +529,9 @@ class VariableConstructor:
                     elif var_name == 'price_quantity':
                         # 价格数量变量单独保存，不合并到主面板
                         logger.info(f"   📊 {var_name}: 单独保存，不合并到主面板")
+                    elif var_name == 'bartik_instruments':
+                        # Bartik工具变量单独保存，专门用于094因果分析模块
+                        logger.info(f"   🔨 {var_name}: 单独保存，供094因果分析模块使用")
                     else:
                         # 其他变量按year和country合并
                         panel = panel.merge(var_data, on=['year', 'country'], how='left')
@@ -480,7 +541,7 @@ class VariableConstructor:
                     if after_len == before_len:
                         merge_count += 1
                         # 统计覆盖率 - 改进版本
-                        if var_name != 'us_prod_shock' and var_name != 'price_quantity':
+                        if var_name not in ['us_prod_shock', 'price_quantity', 'bartik_instruments']:
                             # 获取合并后实际的非空值数量
                             var_columns = [col for col in var_data.columns if col not in ['year', 'country']]
                             if var_columns:
@@ -501,7 +562,7 @@ class VariableConstructor:
             logger.info("🌍 合并地理距离数据...")
             
             # 读取地理距离JSON文件
-            distance_json_path = Path("../04_dli_analysis/complete_us_distances_cepii.json")
+            distance_json_path = Path("../07_dli_analysis/complete_us_distances_cepii.json")
             if distance_json_path.exists():
                 with open(distance_json_path, 'r', encoding='utf-8') as f:
                     distance_data = json.load(f)
